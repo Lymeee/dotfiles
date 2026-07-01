@@ -1,0 +1,1259 @@
+18:34:03.212: Platform: Wayland
+18:34:03.212: CPU Name: AMD Ryzen 7 9800X3D 8-Core Processor
+18:34:03.212: CPU Speed: 5341.152MHz
+18:34:03.212: Physical Cores: 8, Logical Cores: 16
+18:34:03.212: Physical Memory: 31729MB Total, 5874MB Free
+18:34:03.212: Kernel Version: Linux 7.0.12-zen1-1-zen
+18:34:03.212: Distribution: "Arch Linux" Unknown
+18:34:03.212: Desktop Environment: KDE (KDE)
+18:34:03.213: Session Type: wayland
+18:34:03.213: Current Date/Time: 2026-06-23, 06:34:03 PM
+18:34:03.213: Browser Hardware Acceleration: true
+18:34:03.213: Qt Version: 6.11.1 (runtime), 6.11.1 (compiled)
+18:34:03.213: Portable mode: false
+18:34:03.241: OBS 32.1.2 (linux)
+18:34:03.241: ---------------------------------
+18:34:03.241: ---------------------------------
+18:34:03.241: audio settings reset:
+18:34:03.241: 	samples per sec: 48000
+18:34:03.241: 	speakers:        2
+18:34:03.241: 	max buffering:   960 milliseconds
+18:34:03.241: 	buffering type:  dynamically increasing
+18:34:03.242: ---------------------------------
+18:34:03.242: Initializing OpenGL...
+18:34:03.242: Using EGL/Wayland
+18:34:03.262: Initialized EGL 1.5
+18:34:03.270: Loading up OpenGL on adapter AMD AMD Radeon RX 9070 XT (radeonsi, gfx1201, ACO, DRM 3.64, 7.0.12-zen1-1-zen)
+18:34:03.270: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 26.1.3-arch1.2, shading language 4.60
+18:34:03.334: ---------------------------------
+18:34:03.334: video settings reset:
+18:34:03.334: 	base resolution:   2560x1440
+18:34:03.334: 	output resolution: 1920x1080
+18:34:03.334: 	downscale filter:  Lanczos
+18:34:03.334: 	fps:               60/1
+18:34:03.334: 	format:            NV12
+18:34:03.334: 	YUV mode:          Rec. 709/Partial
+18:34:03.334: NV12 texture support enabled
+18:34:03.334: P010 texture support not available
+18:34:03.335: Audio monitoring device:
+18:34:03.335: 	name: Default
+18:34:03.335: 	id: default
+18:34:03.337: ---------------------------------
+18:34:03.339: Failed to load 'en-US' text for module: 'decklink-captions.so'
+18:34:03.340: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+18:34:03.341: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+18:34:03.341: Failed to initialize module 'decklink.so'
+18:34:03.447: [pipewire] Available capture sources:
+18:34:03.447: [pipewire]     - Monitor source
+18:34:03.447: [pipewire]     - Window source
+18:34:03.451: v4l2loopback not installed, virtual camera not registered
+18:34:03.453: [obs-browser]: Version 2.26.9
+18:34:03.453: [obs-browser]: CEF Version 127.0.6533.120 (runtime), 127.0.0-6533-fix-stutter-and-osr-extra-info.3042+g176b09c+chromium-127.0.6533.120 (compiled)
+18:34:03.464: VAAPI: API version 1.23
+18:34:03.464: FFmpeg VAAPI H264 encoding supported
+18:34:03.466: FFmpeg VAAPI AV1 encoding supported
+18:34:03.468: FFmpeg VAAPI HEVC encoding supported
+18:34:03.472: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+18:34:03.473: [obs-multi-rtmp] Load 1 targets, 0 video configs, 0 audio configs
+18:34:03.473: [obs-multi-rtmp] Load config from /home/lymee/.config/obs-studio/basic/profiles/Untitled/obs-multi-rtmp.json
+18:34:03.476: [obs-multi-rtmp] version: 0.7.3.0 by SoraYuki https://github.com/sorayuki/obs-multi-rtmp/
+18:34:03.477: os_dlopen(libnvidia-encode.so.1->libnvidia-encode.so.1): libnvidia-encode.so.1: cannot open shared object file: No such file or directory
+18:34:03.477: 
+18:34:03.477: NVENC not supported
+18:34:03.477: Failed to initialize module 'obs-nvenc.so'
+18:34:03.490: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.7.4 | RPC Version: 1)
+18:34:03.490: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.11.1 | Qt version (run-time): 6.11.1
+18:34:03.490: [obs-websocket] [obs_module_load] Linked ASIO Version: 103800
+18:34:03.493: [obs-websocket] [obs_module_load] Module loaded.
+18:34:03.498: [vlc-video]: VLC 3.0.23 Vetinari found, VLC video source enabled
+18:34:03.498: ---------------------------------
+18:34:03.498:   Loaded Modules:
+18:34:03.498:     vlc-video.so
+18:34:03.498:     text-freetype2.so
+18:34:03.498:     rtmp-services.so
+18:34:03.498:     obs-x264.so
+18:34:03.498:     obs-websocket.so
+18:34:03.498:     obs-webrtc.so
+18:34:03.498:     obs-vst.so
+18:34:03.498:     obs-transitions.so
+18:34:03.498:     obs-qsv11.so
+18:34:03.498:     obs-outputs.so
+18:34:03.498:     obs-multi-rtmp.so
+18:34:03.498:     obs-libfdk.so
+18:34:03.498:     obs-filters.so
+18:34:03.498:     obs-ffmpeg.so
+18:34:03.498:     obs-browser.so
+18:34:03.498:     linux-v4l2.so
+18:34:03.498:     linux-pulseaudio.so
+18:34:03.498:     linux-pipewire.so
+18:34:03.498:     linux-jack.so
+18:34:03.498:     linux-capture.so
+18:34:03.498:     linux-alsa.so
+18:34:03.498:     image-source.so
+18:34:03.498:     frontend-tools.so
+18:34:03.498:     decklink-output-ui.so
+18:34:03.498:     decklink-captions.so
+18:34:03.498: ---------------------------------
+18:34:03.498: ---------------------------------
+18:34:03.498: Available Encoders:
+18:34:03.498:   Video Encoders:
+18:34:03.498: 	- ffmpeg_svt_av1 (SVT-AV1)
+18:34:03.498: 	- ffmpeg_aom_av1 (AOM AV1)
+18:34:03.498: 	- ffmpeg_vaapi_tex (FFmpeg VAAPI H.264)
+18:34:03.498: 	- av1_ffmpeg_vaapi_tex (FFmpeg VAAPI AV1)
+18:34:03.498: 	- hevc_ffmpeg_vaapi_tex (FFmpeg VAAPI HEVC)
+18:34:03.498: 	- obs_x264 (x264)
+18:34:03.498:   Audio Encoders:
+18:34:03.498: 	- ffmpeg_aac (FFmpeg AAC)
+18:34:03.498: 	- ffmpeg_opus (FFmpeg Opus)
+18:34:03.498: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+18:34:03.498: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+18:34:03.498: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+18:34:03.498: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+18:34:03.498: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+18:34:03.498: 	- libfdk_aac (libfdk AAC)
+18:34:03.498: ==== Startup complete ===============================================
+18:34:03.519: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")
+18:34:03.519: All scene data cleared
+18:34:03.519: ------------------------------------------------
+18:34:03.524: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+18:34:03.524: Deduplication logic is being applied to all monitored sources.
+18:34:03.524: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.7) 15.0.0'
+18:34:03.524: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+18:34:03.524: pulse-input: Started recording from 'alsa_output.usb-MOTU_M2_M2MA089BTX-00.HiFi__Line__sink.monitor' (default)
+18:34:03.524: [Loaded global audio device]: 'Desktop Audio'
+18:34:03.524: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.7) 15.0.0'
+18:34:03.524: pulse-input: Audio format: float32le, 48000 Hz, 1 channels
+18:34:03.524: pulse-input: Started recording from 'alsa_input.usb-MOTU_M2_M2MA089BTX-00.HiFi__Mic1__source' (default)
+18:34:03.524: [Loaded global audio device]: 'Mic/Aux'
+18:34:03.524:     - filter: 'Noise Suppression' (noise_suppress_filter_v2)
+18:34:03.524: PipeWire initialized
+18:34:03.525: PipeWire initialized
+18:34:03.526: Switched to scene 'Scene'
+18:34:03.526: ------------------------------------------------
+18:34:03.526: Loaded scenes:
+18:34:03.526: - scene 'Scene':
+18:34:03.526:     - source: 'Screen Capture (PipeWire)' (pipewire-screen-capture-source)
+18:34:03.526:     - source: 'Video Capture Device (PipeWire) (BETA)' (pipewire-camera-source)
+18:34:03.526:     - source: 'Deadlock' (pipewire-screen-capture-source)
+18:34:03.526:     - source: 'Browser' (browser_source)
+18:34:03.526:     - source: 'Count' (text_ft2_source_v2)
+18:34:03.526:     - source: 'Text (FreeType 2)' (text_ft2_source_v2)
+18:34:03.526: ------------------------------------------------
+18:34:03.543: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+18:34:03.543: Deduplication logic is being applied to all monitored sources.
+18:34:03.580: [camera-portal] Successfully accessed cameras
+18:34:03.580: [pipewire] Screencast session created
+18:34:03.581: [pipewire] Screencast session created
+18:34:03.599: [pipewire] Asking for monitor and window
+18:34:03.601: [pipewire] Server version: 1.6.7
+18:34:03.601: [pipewire] Library version: 1.6.7
+18:34:03.601: [pipewire] Header version: 1.6.7
+18:34:03.601: [pipewire] Created registry 0x5630863e08f0
+18:34:03.601: [camera-portal] Found device Dummy-Driver
+18:34:03.601: [camera-portal] Found device Freewheel-Driver
+18:34:03.601: [camera-portal] Found device Midi-Bridge
+18:34:03.601: [camera-portal] Found device bluez_midi.server
+18:34:03.601: [camera-portal] Found device alsa_output.pci-0000_03_00.1.pro-output-3
+18:34:03.601: [camera-portal] Found device alsa_output.pci-0000_03_00.1.pro-output-7
+18:34:03.601: [camera-portal] Found device alsa_output.pci-0000_03_00.1.pro-output-8
+18:34:03.601: [camera-portal] Found device alsa_output.pci-0000_03_00.1.pro-output-9
+18:34:03.601: [camera-portal] Found device alsa_output.usb-MOTU_M2_M2MA089BTX-00.HiFi__Line__sink
+18:34:03.601: [camera-portal] Found device alsa_input.hw_M2_0
+18:34:03.601: [camera-portal] Found device alsa_input.usb-MOTU_M2_M2MA089BTX-00.HiFi__Mic1__source
+18:34:03.601: [camera-portal] Found device alsa_input.usb-MOTU_M2_M2MA089BTX-00.HiFi__Mic1__source.split
+18:34:03.601: [camera-portal] Found device alsa_output.usb-Generic_USB_Audio-00.HiFi_5_1__SPDIF__sink
+18:34:03.601: [camera-portal] Found device alsa_output.usb-Generic_USB_Audio-00.HiFi_5_1__Speaker__sink
+18:34:03.601: [camera-portal] Found device alsa_output.usb-Generic_USB_Audio-00.HiFi_5_1__Headphones__sink
+18:34:03.601: [camera-portal] Found device alsa_input.usb-Generic_USB_Audio-00.HiFi_5_1__Line__source
+18:34:03.601: [camera-portal] Found device alsa_input.usb-Generic_USB_Audio-00.HiFi_5_1__Mic__source
+18:34:03.601: [camera-portal] Found device v4l2_input.pci-0000_6e_00.4-usb-0_1_1.0
+18:34:03.601: [camera-portal] streaming camera 'v4l2_input.pci-0000_6e_00.4-usb-0_1_1.0'
+18:34:03.601: [pipewire] Created stream 0x7fe1b400abd0
+18:34:03.601: [pipewire] Stream 0x7fe1b400abd0 state: "connecting" (error: none)
+18:34:03.602: [pipewire] Playing stream 0x7fe1b400abd0
+18:34:03.602: [camera-portal] Found device FMOD Ex App
+18:34:03.602: [camera-portal] Found device Revolution Idle.exe
+18:34:03.602: [camera-portal] Found device Firefox
+18:34:03.602: [camera-portal] Found device kwin_wayland
+18:34:03.602: [camera-portal] Found device plasmashell
+18:34:03.602: [camera-portal] Found device OBS
+18:34:03.602: [camera-portal] Found device OBS
+18:34:03.602: [pipewire] Asking for monitor and window
+18:34:03.603: [pipewire] Stream 0x7fe1b400abd0 state: "paused" (error: none)
+18:34:03.603: [camera-portal] Found device obs
+18:34:03.821: [pipewire] Negotiated format:
+18:34:03.821: [pipewire]     Format: 4 (Spa:Enum:VideoFormat:YUY2)
+18:34:03.821: [pipewire]     Size: 1920x1080
+18:34:03.821: [pipewire]     Framerate: 60/1
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.822: [camera-portal] Found device kwin_wayland
+18:34:03.823: [pipewire] Error id:41 seq:286 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:34:03.824: [pipewire] Stream 0x7fe1b400abd0 state: "streaming" (error: none)
+18:34:03.830: [pipewire] source selected, setting up screencast
+18:34:03.963: [camera-portal] Found device xdg-desktop-portal-kde
+18:34:03.963: [camera-portal] Found device xdg-desktop-portal-kde
+18:34:03.963: [camera-portal] Found device xdg-desktop-portal-kde
+18:34:03.963: [camera-portal] Found device xdg-desktop-portal-kde
+18:34:03.963: [camera-portal] Found device xdg-desktop-portal-kde
+18:34:03.963: [camera-portal] Found device xdg-desktop-portal-kde
+18:34:03.963: [camera-portal] Found device xdg-desktop-portal-kde
+18:34:03.963: [camera-portal] Found device xdg-desktop-portal-kde
+18:34:03.963: [camera-portal] Found device xdg-desktop-portal-kde
+18:34:03.964: [camera-portal] Found device xdg-desktop-portal-kde
+18:34:03.964: [pipewire] Error id:31 seq:316 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:34:03.965: [pipewire] Server version: 1.6.7
+18:34:03.965: [pipewire] Library version: 1.6.7
+18:34:03.965: [pipewire] Header version: 1.6.7
+18:34:03.965: [pipewire] Created stream 0x563086159920
+18:34:03.965: [pipewire] Stream 0x563086159920 state: "connecting" (error: none)
+18:34:03.965: [pipewire] Playing stream 0x563086159920
+18:34:03.965: [pipewire] Stream 0x563086159920 state: "paused" (error: none)
+18:34:03.965: [camera-portal] Found device obs
+18:34:03.986: [pipewire] Negotiated format:
+18:34:03.986: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+18:34:03.986: [pipewire]     Modifier: 0x0
+18:34:03.986: [pipewire]     Size: 2560x1440
+18:34:03.986: [pipewire]     Framerate: 0/1
+18:34:03.986: [pipewire] Negotiated format:
+18:34:03.987: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+18:34:03.987: [pipewire]     Modifier: 0x200000000082305
+18:34:03.987: [pipewire]     Size: 2560x1440
+18:34:03.987: [pipewire]     Framerate: 0/1
+18:34:03.989: [pipewire] Stream 0x563086159920 state: "streaming" (error: none)
+18:34:04.073: adding 21 milliseconds of audio buffering, total audio buffering is now 21 milliseconds (source: Desktop Audio)
+18:34:04.073: 
+18:34:04.116: adding 21 milliseconds of audio buffering, total audio buffering is now 42 milliseconds (source: Mic/Aux)
+18:34:04.116: 
+18:34:06.704: [pipewire] Failed to start screencast, denied or cancelled by user
+18:34:06.713: [pipewire-camera] Removed device xdg-desktop-portal-kde
+18:34:06.716: [pipewire-camera] Removed device kwin_wayland
+18:34:08.778: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+18:34:08.778: [obs-multi-rtmp] Invalid protocol "", maybe broken config file.
+18:34:08.778: ReloadProperty did not handle property of type 4
+18:34:08.778: ReloadProperty did not handle property of type 4
+18:34:08.778: ReloadProperty did not handle property of type 1
+18:34:08.787: [obs-multi-rtmp] Invalid protocol "", maybe broken config file.
+18:34:08.787: ReloadProperty did not handle property of type 2
+18:34:08.788: ReloadProperty did not handle property of type 6
+18:34:08.788: ReloadProperty did not handle property of type 6
+18:34:14.071: ReloadProperty did not handle property of type 4
+18:34:14.071: ReloadProperty did not handle property of type 4
+18:34:14.071: ReloadProperty did not handle property of type 1
+18:34:43.489: [camera-portal] Found device kwin_wayland
+18:34:43.489: [camera-portal] Found device kwin_wayland
+18:34:43.495: [pipewire-camera] Removed device plasmashell
+18:34:43.495: [camera-portal] Found device plasmashell
+18:34:43.495: [camera-portal] Found device plasmashell
+18:34:43.495: [pipewire] Error id:41 seq:375 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:34:44.393: [camera-portal] Found device Firefox
+18:34:44.574: [pipewire-camera] Removed device Firefox
+18:35:09.417: adding 128 milliseconds of audio buffering, total audio buffering is now 170 milliseconds (source: Mic/Aux)
+18:35:09.417: 
+18:35:11.145: adding 64 milliseconds of audio buffering, total audio buffering is now 234 milliseconds (source: Mic/Aux)
+18:35:11.145: 
+18:35:14.448: [camera-portal] Found device Firefox
+18:35:14.448: [camera-portal] Found device Firefox
+18:35:14.448: [pipewire] Error id:24 seq:426 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:35:14.682: [pipewire-camera] Removed device Firefox
+18:35:14.682: [camera-portal] Found device Firefox
+18:35:14.682: [pipewire] Error id:24 seq:457 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:35:14.703: [pipewire-camera] Removed device Firefox
+18:35:19.744: ReloadProperty did not handle property of type 4
+18:35:19.744: ReloadProperty did not handle property of type 4
+18:35:19.744: ReloadProperty did not handle property of type 1
+18:36:19.154: [camera-portal] Found device Firefox
+18:36:19.154: [pipewire] Error id:24 seq:488 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:36:20.515: [pipewire-camera] Removed device Firefox
+18:36:20.683: [camera-portal] Found device Firefox
+18:36:21.323: [pipewire-camera] Removed device Firefox
+18:36:21.359: [camera-portal] Found device Firefox
+18:36:22.046: [pipewire-camera] Removed device Firefox
+18:36:22.062: [camera-portal] Found device Firefox
+18:36:22.942: [pipewire-camera] Removed device Firefox
+18:36:22.974: [camera-portal] Found device Firefox
+18:36:24.921: [pipewire-camera] Removed device Firefox
+18:36:24.974: [camera-portal] Found device Firefox
+18:36:26.808: [pipewire-camera] Removed device Firefox
+18:36:26.859: [camera-portal] Found device Firefox
+18:36:27.558: [pipewire-camera] Removed device Firefox
+18:36:27.598: [camera-portal] Found device Firefox
+18:36:28.886: [pipewire-camera] Removed device Firefox
+18:36:28.987: [camera-portal] Found device Firefox
+18:36:28.987: [pipewire] Error id:24 seq:784 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:36:29.467: [pipewire-camera] Removed device Firefox
+18:36:29.499: [camera-portal] Found device Firefox
+18:36:51.124: ReloadProperty did not handle property of type 4
+18:36:51.124: ReloadProperty did not handle property of type 4
+18:36:51.124: ReloadProperty did not handle property of type 1
+18:36:51.255: [obs-multi-rtmp] Save 2 targets, 0 video configs, 0 audio configs
+18:36:51.255: [obs-multi-rtmp] Save config into /home/lymee/.config/obs-studio/basic/profiles/Untitled/obs-multi-rtmp.json
+18:36:51.256: [obs-multi-rtmp] Save 2 targets, 0 video configs, 0 audio configs
+18:36:51.256: [obs-multi-rtmp] Save config into /home/lymee/.config/obs-studio/basic/profiles/Untitled/obs-multi-rtmp.json
+18:36:57.203: [camera-portal] Found device kwin_wayland
+18:36:57.204: [camera-portal] Found device plasmashell
+18:37:12.386: [camera-portal] Found device kwin_wayland
+18:37:12.386: [camera-portal] Found device plasmashell
+18:37:17.251: [camera-portal] Found device kwin_wayland
+18:37:17.252: [camera-portal] Found device plasmashell
+18:37:36.559: [camera-portal] Found device Firefox
+18:37:36.565: [pipewire-camera] Removed device Firefox
+18:37:36.573: [camera-portal] Found device Firefox
+18:37:37.969: [pipewire-camera] Removed device Firefox
+18:38:32.638: [camera-portal] Found device kwin_wayland
+18:38:32.645: [pipewire-camera] Removed device plasmashell
+18:38:32.645: [camera-portal] Found device plasmashell
+18:38:32.645: [pipewire] Error id:41 seq:1001 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:32.800: [pipewire-camera] Removed device kwin_wayland
+18:38:32.800: [pipewire-camera] Removed device plasmashell
+18:38:32.800: [camera-portal] Found device kwin_wayland
+18:38:32.800: [pipewire] Error id:41 seq:1015 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:32.800: [camera-portal] Found device plasmashell
+18:38:32.800: [pipewire] Error id:26 seq:1021 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:35.751: [pipewire-camera] Removed device kwin_wayland
+18:38:35.751: [camera-portal] Found device kwin_wayland
+18:38:35.752: [pipewire] Error id:41 seq:1035 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:35.753: [pipewire-camera] Removed device plasmashell
+18:38:35.753: [camera-portal] Found device plasmashell
+18:38:35.753: [pipewire] Error id:26 seq:1041 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:35.849: [camera-portal] Found device kwin_wayland
+18:38:35.849: [pipewire] Error id:31 seq:1056 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:35.850: [camera-portal] Found device kwin_wayland
+18:38:35.853: [camera-portal] Found device kwin_wayland
+18:38:35.856: [pipewire-camera] Removed device plasmashell
+18:38:35.856: [camera-portal] Found device plasmashell
+18:38:35.856: [camera-portal] Found device plasmashell
+18:38:35.856: [camera-portal] Found device plasmashell
+18:38:35.856: [pipewire] Error id:24 seq:1080 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.082: [camera-portal] Found device Overwatch.exe
+18:38:44.086: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.087: [camera-portal] Found device Overwatch.exe
+18:38:44.098: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.098: [camera-portal] Found device Overwatch.exe
+18:38:44.098: [pipewire] Error id:41 seq:1157 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.110: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.110: [pipewire] Error id:0 seq:1175 res:-2 (No such file or directory): unknown resource 41 op:2
+18:38:44.110: [camera-portal] Found device Overwatch.exe
+18:38:44.110: [pipewire] Error id:41 seq:1186 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.123: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.123: [camera-portal] Found device Overwatch.exe
+18:38:44.123: [pipewire] Error id:41 seq:1215 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.139: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.139: [pipewire] Error id:0 seq:1233 res:-2 (No such file or directory): unknown resource 41 op:2
+18:38:44.139: [camera-portal] Found device Overwatch.exe
+18:38:44.139: [pipewire] Error id:41 seq:1244 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.153: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.153: [camera-portal] Found device Overwatch.exe
+18:38:44.153: [pipewire] Error id:41 seq:1273 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.164: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.165: [camera-portal] Found device Overwatch.exe
+18:38:44.165: [pipewire] Error id:41 seq:1302 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.177: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.178: [camera-portal] Found device Overwatch.exe
+18:38:44.178: [pipewire] Error id:41 seq:1331 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.191: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.191: [camera-portal] Found device Overwatch.exe
+18:38:44.191: [pipewire] Error id:41 seq:1360 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.205: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.205: [camera-portal] Found device Overwatch.exe
+18:38:44.237: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.237: [camera-portal] Found device Overwatch.exe
+18:38:44.237: [pipewire] Error id:41 seq:1408 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.262: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.262: [camera-portal] Found device Overwatch.exe
+18:38:44.263: [pipewire] Error id:41 seq:1431 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.277: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.277: [camera-portal] Found device Overwatch.exe
+18:38:44.277: [pipewire] Error id:41 seq:1454 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.293: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.293: [camera-portal] Found device Overwatch.exe
+18:38:44.293: [pipewire] Error id:41 seq:1477 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.306: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.307: [camera-portal] Found device Overwatch.exe
+18:38:44.307: [pipewire] Error id:41 seq:1500 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.318: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.318: [pipewire] Error id:0 seq:1516 res:-2 (No such file or directory): unknown resource 41 op:2
+18:38:44.318: [camera-portal] Found device Overwatch.exe
+18:38:44.318: [pipewire] Error id:41 seq:1525 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.329: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.329: [camera-portal] Found device Overwatch.exe
+18:38:44.329: [pipewire] Error id:0 seq:1539 res:-2 (No such file or directory): unknown resource 41 op:2
+18:38:44.329: [pipewire] Error id:41 seq:1548 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.343: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.343: [pipewire] Error id:0 seq:1562 res:-2 (No such file or directory): unknown resource 41 op:2
+18:38:44.343: [camera-portal] Found device Overwatch.exe
+18:38:44.344: [pipewire] Error id:41 seq:1571 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.357: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.358: [camera-portal] Found device Overwatch.exe
+18:38:44.358: [pipewire] Error id:41 seq:1594 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.369: [pipewire-camera] Removed device Overwatch.exe
+18:38:44.369: [camera-portal] Found device Overwatch.exe
+18:38:44.369: [pipewire] Error id:0 seq:1612 res:-2 (No such file or directory): unknown resource 41 op:2
+18:38:44.370: [pipewire] Error id:41 seq:1623 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:38:44.381: [pipewire-camera] Removed device Overwatch.exe
+18:38:46.059: [camera-portal] Found device Overwatch
+18:40:05.105: PipeWire initialized
+18:40:05.108: [pipewire] Screencast session created
+18:40:05.109: [pipewire] Asking for monitor and window
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.201: [camera-portal] Found device kwin_wayland
+18:40:05.202: [pipewire] Error id:46 seq:1715 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:40:05.211: [camera-portal] Found device kwin_wayland
+18:40:05.211: [camera-portal] Found device kwin_wayland
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.288: [camera-portal] Found device xdg-desktop-portal-kde
+18:40:05.289: [pipewire] Error id:48 seq:1768 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:40:08.483: [camera-portal] Found device kwin_wayland
+18:40:08.483: [pipewire] Error id:47 seq:1796 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:40:08.486: [pipewire] source selected, setting up screencast
+18:40:08.500: [pipewire-camera] Removed device xdg-desktop-portal-kde
+18:40:08.511: [pipewire] Server version: 1.6.7
+18:40:08.511: [pipewire] Library version: 1.6.7
+18:40:08.511: [pipewire] Header version: 1.6.7
+18:40:08.511: [pipewire] Created stream 0x5630865fdbd0
+18:40:08.511: [pipewire] Stream 0x5630865fdbd0 state: "connecting" (error: none)
+18:40:08.511: [pipewire] Playing stream 0x5630865fdbd0
+18:40:08.511: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+18:40:08.511: [camera-portal] Found device obs
+18:40:08.526: [pipewire] Negotiated format:
+18:40:08.526: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+18:40:08.526: [pipewire]     Modifier: 0x0
+18:40:08.526: [pipewire]     Size: 2560x1440
+18:40:08.526: [pipewire]     Framerate: 0/1
+18:40:08.526: [pipewire] Negotiated format:
+18:40:08.526: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+18:40:08.526: [pipewire]     Modifier: 0x200000000082305
+18:40:08.526: [pipewire]     Size: 2560x1440
+18:40:08.526: [pipewire]     Framerate: 0/1
+18:40:08.527: [pipewire] Stream 0x5630865fdbd0 state: "streaming" (error: none)
+18:40:12.594: Go live URL: https://ingest.twitch.tv/api/v3/GetClientConfiguration
+18:40:12.594: Preparing enhanced broadcasting stream for:
+18:40:12.594:     custom config:  No
+18:40:12.594:     config url:     https://ingest.twitch.tv/api/v3/GetClientConfiguration
+18:40:12.594:   settings:
+18:40:12.594:     service:               Twitch
+18:40:12.594:     max aggregate bitrate: Auto (0)
+18:40:12.594:     max video tracks:      Auto (0)
+18:40:12.594:     custom rtmp url:       No ('')
+18:40:12.594:     vod track:             No
+18:40:12.594:     canvases:              Main
+18:40:12.600: Go live POST data: {"authentication":"CENSORED","capabilities":{"cpu":{"logical_cores":16,"name":"AMD Ryzen 7 9800X3D 8-Core Processor","physical_cores":8,"speed":5271},"gaming_features":null,"gpu":[{"dedicated_video_memory":17179869184,"device_id":30032,"driver_version":"4.6 (Core Profile) Mesa 26.1.3-arch1.2","model":"Radeon RX 9070/9070 XT/9070 GRE","shared_system_memory":16635498496,"vendor_id":4098}],"memory":{"free":282230784,"total":33270996992},"system":{"arm":false,"armEmulation":false,"bits":64,"build":0,"name":"Arch Linux","release":"","revision":"","version":"Linux 7.0.12-zen1-1-zen #1 ZEN SMP PREEMPT_DYNAMIC Wed, 10 Jun 2026 08:57:50 +0000"}},"client":{"name":"obs-studio","supported_codecs":["h264","h265","av1"],"version":"32.1.2"},"preferences":{"audio_channels":2,"audio_fixed_buffering":false,"audio_max_buffering_ms":960,"audio_samples_per_sec":48000,"canvases":[{"canvas_height":1440,"canvas_width":2560,"framerate":{"denominator":1,"numerator":60},"height":1080,"width":1920}],"composition_gpu_index":0,"maximum_aggregate_bitrate":null,"maximum_video_tracks":null,"vod_track_audio":false},"schema_version":"2025-01-25","service":"IVS"}
+18:40:13.122: Go live response data: {
+18:40:13.122:     "audio_configurations": {
+18:40:13.122:         "live": [
+18:40:13.122:             {
+18:40:13.122:                 "channels": 2,
+18:40:13.122:                 "codec": "aac",
+18:40:13.122:                 "settings": {
+18:40:13.122:                     "bitrate": 160
+18:40:13.122:                 },
+18:40:13.122:                 "track_id": 0
+18:40:13.122:             }
+18:40:13.122:         ],
+18:40:13.122:         "vod": []
+18:40:13.122:     },
+18:40:13.122:     "encoder_configurations": [
+18:40:13.122:         {
+18:40:13.122:             "bitrate_interpolation_points": [
+18:40:13.122:                 0,
+18:40:13.122:                 4950,
+18:40:13.122:                 6000,
+18:40:13.122:                 7500
+18:40:13.122:             ],
+18:40:13.122:             "canvas_index": 0,
+18:40:13.122:             "framerate": {
+18:40:13.122:                 "denominator": 1,
+18:40:13.122:                 "numerator": 60
+18:40:13.122:             },
+18:40:13.122:             "gpu_scale_type": "OBS_SCALE_BICUBIC",
+18:40:13.122:             "height": 1080,
+18:40:13.122:             "settings": {
+18:40:13.122:                 "bf": 2,
+18:40:13.122:                 "bitrate": 7500,
+18:40:13.122:                 "ffmpeg_opts": "",
+18:40:13.122:                 "keyint_sec": 2,
+18:40:13.122:                 "preset": "quality",
+18:40:13.122:                 "profile": "high",
+18:40:13.122:                 "rate_control": "CBR",
+18:40:13.122:                 "repeat_headers": false
+18:40:13.122:             },
+18:40:13.122:             "type": "ffmpeg_vaapi_tex",
+18:40:13.122:             "width": 1920
+18:40:13.122:         },
+18:40:13.122:         {
+18:40:13.122:             "bitrate_interpolation_points": [
+18:40:13.122:                 0,
+18:40:13.122:                 2800,
+18:40:13.122:                 3500,
+18:40:13.122:                 3500
+18:40:13.122:             ],
+18:40:13.122:             "canvas_index": 0,
+18:40:13.122:             "framerate": {
+18:40:13.122:                 "denominator": 1,
+18:40:13.122:                 "numerator": 60
+18:40:13.122:             },
+18:40:13.122:             "gpu_scale_type": "OBS_SCALE_BICUBIC",
+18:40:13.122:             "height": 720,
+18:40:13.122:             "settings": {
+18:40:13.122:                 "bf": 2,
+18:40:13.122:                 "bitrate": 3500,
+18:40:13.122:                 "ffmpeg_opts": "",
+18:40:13.122:                 "keyint_sec": 2,
+18:40:13.122:                 "preset": "quality",
+18:40:13.122:                 "profile": "high",
+18:40:13.122:                 "rate_control": "CBR",
+18:40:13.122:                 "repeat_headers": false
+18:40:13.122:             },
+18:40:13.122:             "type": "ffmpeg_vaapi_tex",
+18:40:13.122:             "width": 1280
+18:40:13.122:         },
+18:40:13.122:         {
+18:40:13.122:             "bitrate_interpolation_points": [
+18:40:13.122:                 0,
+18:40:13.122:                 1000,
+18:40:13.122:                 1000,
+18:40:13.122:                 1000
+18:40:13.122:             ],
+18:40:13.122:             "canvas_index": 0,
+18:40:13.122:             "framerate": {
+18:40:13.122:                 "denominator": 1,
+18:40:13.122:                 "numerator": 30
+18:40:13.122:             },
+18:40:13.122:             "gpu_scale_type": "OBS_SCALE_BICUBIC",
+18:40:13.122:             "height": 480,
+18:40:13.122:             "settings": {
+18:40:13.122:                 "bf": 2,
+18:40:13.122:                 "bitrate": 1000,
+18:40:13.122:                 "ffmpeg_opts": "",
+18:40:13.122:                 "keyint_sec": 2,
+18:40:13.122:                 "preset": "quality",
+18:40:13.122:                 "profile": "high",
+18:40:13.122:                 "rate_control": "CBR",
+18:40:13.122:                 "repeat_headers": false
+18:40:13.122:             },
+18:40:13.122:             "type": "ffmpeg_vaapi_tex",
+18:40:13.122:             "width": 852
+18:40:13.122:         },
+18:40:13.122:         {
+18:40:13.122:             "bitrate_interpolation_points": [
+18:40:13.122:                 0,
+18:40:13.122:                 500,
+18:40:13.122:                 500,
+18:40:13.122:                 500
+18:40:13.122:             ],
+18:40:13.122:             "canvas_index": 0,
+18:40:13.122:             "framerate": {
+18:40:13.122:                 "denominator": 1,
+18:40:13.122:                 "numerator": 30
+18:40:13.122:             },
+18:40:13.122:             "gpu_scale_type": "OBS_SCALE_BICUBIC",
+18:40:13.122:             "height": 360,
+18:40:13.122:             "settings": {
+18:40:13.122:                 "bf": 2,
+18:40:13.122:                 "bitrate": 500,
+18:40:13.122:                 "ffmpeg_opts": "",
+18:40:13.122:                 "keyint_sec": 2,
+18:40:13.122:                 "preset": "quality",
+18:40:13.122:                 "profile": "main",
+18:40:13.122:                 "rate_control": "CBR",
+18:40:13.122:                 "repeat_headers": false
+18:40:13.122:             },
+18:40:13.122:             "type": "ffmpeg_vaapi_tex",
+18:40:13.122:             "width": 640
+18:40:13.122:         },
+18:40:13.122:         {
+18:40:13.122:             "bitrate_interpolation_points": [
+18:40:13.122:                 0,
+18:40:13.122:                 200,
+18:40:13.122:                 200,
+18:40:13.122:                 200
+18:40:13.122:             ],
+18:40:13.122:             "canvas_index": 0,
+18:40:13.122:             "framerate": {
+18:40:13.122:                 "denominator": 1,
+18:40:13.122:                 "numerator": 30
+18:40:13.122:             },
+18:40:13.122:             "gpu_scale_type": "OBS_SCALE_BICUBIC",
+18:40:13.122:             "height": 160,
+18:40:13.122:             "settings": {
+18:40:13.122:                 "bf": 2,
+18:40:13.122:                 "bitrate": 200,
+18:40:13.122:                 "ffmpeg_opts": "",
+18:40:13.122:                 "keyint_sec": 2,
+18:40:13.122:                 "preset": "quality",
+18:40:13.122:                 "profile": "main",
+18:40:13.122:                 "rate_control": "CBR",
+18:40:13.122:                 "repeat_headers": false
+18:40:13.122:             },
+18:40:13.122:             "type": "ffmpeg_vaapi_tex",
+18:40:13.122:             "width": 284
+18:40:13.122:         }
+18:40:13.122:     ],
+18:40:13.122:     "ingest_endpoints": [
+18:40:13.122:         {
+18:40:13.122:             "authentication": "CENSORED",
+18:40:13.122:             "protocol": "RTMP",
+18:40:13.122:             "url_template": "rtmp://ingest.global-contribute.live-video.net/app/{stream_key}"
+18:40:13.122:         },
+18:40:13.122:         {
+18:40:13.122:             "authentication": "CENSORED",
+18:40:13.122:             "protocol": "RTMPS",
+18:40:13.122:             "url_template": "rtmps://ingest.global-contribute.live-video.net/app/{stream_key}"
+18:40:13.122:         }
+18:40:13.122:     ],
+18:40:13.122:     "meta": {
+18:40:13.122:         "config_id": "dcee80cf-3b1a-4f8e-95ff-5cee78d0d038",
+18:40:13.122:         "required_encode_resource_estimate_percent": 30,
+18:40:13.122:         "schema_version": "2025-01-25",
+18:40:13.122:         "service": "IVS"
+18:40:13.122:     }
+18:40:13.122: }
+18:40:13.122: Enhanced broadcasting config_id: 'dcee80cf-3b1a-4f8e-95ff-5cee78d0d038'
+18:40:13.124: encoder 'multitrack video video encoder 0': Scaled resolution matches output resolution, scaling disabled
+18:40:13.128: Setting frame rate divisor to 2 for encoder 2
+18:40:13.130: Setting frame rate divisor to 2 for encoder 3
+18:40:13.132: Setting frame rate divisor to 2 for encoder 4
+18:40:13.132: Using stream key supplied by autoconfig
+18:40:13.132: Using URL template: 'rtmp://ingest.global-contribute.live-video.net/app/{stream_key}'
+18:40:13.132: NV12 texture support enabled
+18:40:13.132: P010 texture support not available
+18:40:13.133: ---------------------------------
+18:40:13.145: [FFmpeg VAAPI encoder: 'multitrack video video encoder 0'] settings:
+18:40:13.145: 	device:       /dev/dri/renderD128
+18:40:13.145: 	rate_control: CBR
+18:40:13.145: 	profile:      100
+18:40:13.145: 	level:        -99
+18:40:13.145: 	qp:           0
+18:40:13.145: 	bitrate:      7500
+18:40:13.145: 	maxrate:      7500
+18:40:13.145: 	keyint:       120
+18:40:13.145: 	width:        1920
+18:40:13.145: 	height:       1080
+18:40:13.145: 	b-frames:     2
+18:40:13.145: 	ffmpeg opts:  
+18:40:13.145: 
+18:40:13.149: NV12 texture support enabled
+18:40:13.150: P010 texture support not available
+18:40:13.150: ---------------------------------
+18:40:13.150: [FFmpeg VAAPI encoder: 'multitrack video video encoder 1'] settings:
+18:40:13.150: 	device:       /dev/dri/renderD128
+18:40:13.150: 	rate_control: CBR
+18:40:13.150: 	profile:      100
+18:40:13.150: 	level:        -99
+18:40:13.150: 	qp:           0
+18:40:13.150: 	bitrate:      3500
+18:40:13.150: 	maxrate:      3500
+18:40:13.150: 	keyint:       120
+18:40:13.150: 	width:        1280
+18:40:13.150: 	height:       720
+18:40:13.150: 	b-frames:     2
+18:40:13.150: 	ffmpeg opts:  
+18:40:13.150: 
+18:40:13.152: NV12 texture support enabled
+18:40:13.152: P010 texture support not available
+18:40:13.152: ---------------------------------
+18:40:13.152: [FFmpeg VAAPI encoder: 'multitrack video video encoder 2'] settings:
+18:40:13.152: 	device:       /dev/dri/renderD128
+18:40:13.152: 	rate_control: CBR
+18:40:13.152: 	profile:      100
+18:40:13.152: 	level:        -99
+18:40:13.152: 	qp:           0
+18:40:13.152: 	bitrate:      1000
+18:40:13.152: 	maxrate:      1000
+18:40:13.152: 	keyint:       60
+18:40:13.152: 	width:        852
+18:40:13.152: 	height:       480
+18:40:13.152: 	b-frames:     2
+18:40:13.152: 	ffmpeg opts:  
+18:40:13.152: 
+18:40:13.154: NV12 texture support enabled
+18:40:13.154: P010 texture support not available
+18:40:13.154: ---------------------------------
+18:40:13.155: [FFmpeg VAAPI encoder: 'multitrack video video encoder 3'] settings:
+18:40:13.155: 	device:       /dev/dri/renderD128
+18:40:13.155: 	rate_control: CBR
+18:40:13.155: 	profile:      77
+18:40:13.155: 	level:        -99
+18:40:13.155: 	qp:           0
+18:40:13.155: 	bitrate:      500
+18:40:13.155: 	maxrate:      500
+18:40:13.155: 	keyint:       60
+18:40:13.155: 	width:        640
+18:40:13.155: 	height:       360
+18:40:13.155: 	b-frames:     2
+18:40:13.155: 	ffmpeg opts:  
+18:40:13.155: 
+18:40:13.157: NV12 texture support enabled
+18:40:13.157: P010 texture support not available
+18:40:13.157: ---------------------------------
+18:40:13.157: [FFmpeg VAAPI encoder: 'multitrack video video encoder 4'] settings:
+18:40:13.157: 	device:       /dev/dri/renderD128
+18:40:13.157: 	rate_control: CBR
+18:40:13.157: 	profile:      77
+18:40:13.157: 	level:        -99
+18:40:13.157: 	qp:           0
+18:40:13.157: 	bitrate:      200
+18:40:13.157: 	maxrate:      200
+18:40:13.157: 	keyint:       60
+18:40:13.157: 	width:        284
+18:40:13.157: 	height:       160
+18:40:13.157: 	b-frames:     2
+18:40:13.157: 	ffmpeg opts:  
+18:40:13.157: 
+18:40:13.168: libfdk_aac encoder created
+18:40:13.168: libfdk_aac bitrate: 160, channels: 2
+18:40:13.168: [rtmp stream: 'rtmp multitrack video'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 0' does not support on-the-fly bitrate reconfiguration.
+18:40:13.168: [rtmp stream: 'rtmp multitrack video'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 1' does not support on-the-fly bitrate reconfiguration.
+18:40:13.168: [rtmp stream: 'rtmp multitrack video'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 2' does not support on-the-fly bitrate reconfiguration.
+18:40:13.168: [rtmp stream: 'rtmp multitrack video'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 3' does not support on-the-fly bitrate reconfiguration.
+18:40:13.168: [rtmp stream: 'rtmp multitrack video'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 4' does not support on-the-fly bitrate reconfiguration.
+18:40:13.168: [rtmp stream: 'rtmp multitrack video'] Successfully loaded dynamic bitrate interpolation settings
+18:40:13.168: [rtmp stream: 'rtmp multitrack video'] Connecting to RTMP URL rtmp://ingest.global-contribute.live-video.net/app...
+18:40:14.027: [rtmp stream: 'rtmp multitrack video'] Connection to rtmp://ingest.global-contribute.live-video.net/app (35.55.30.3) successful
+18:40:14.042: ==== Streaming Start ===============================================
+18:40:50.496: [obs-multi-rtmp] Load audio encoder config failed for Kick. Could not determine additional tracks.
+18:40:50.496: [rtmp stream: 'multi-output'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 0' does not support on-the-fly bitrate reconfiguration.
+18:40:50.496: [rtmp stream: 'multi-output'] Connecting to RTMP URL rtmps://fa723fc1b171.global-contribute.live-video.net/...
+18:40:51.143: [obs-multi-rtmp] Load audio encoder config failed for Youtube. Could not determine additional tracks.
+18:40:51.143: [rtmp stream: 'multi-output'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 0' does not support on-the-fly bitrate reconfiguration.
+18:40:51.143: [rtmp stream: 'multi-output'] Connecting to RTMP URL rtmp://a.rtmp.youtube.com/live2...
+18:40:51.443: [rtmp stream: 'multi-output'] Connection to rtmp://a.rtmp.youtube.com/live2 (173.194.216.134) successful
+18:40:51.526: [rtmp stream: 'multi-output'] Connection to rtmps://fa723fc1b171.global-contribute.live-video.net/ (35.55.32.58) successful
+18:42:40.667: [camera-portal] Found device Overwatch
+18:42:40.673: [camera-portal] Found device Overwatch
+18:43:53.578: [pipewire-camera] Removed device Overwatch
+18:44:05.823: [camera-portal] Found device Overwatch
+18:44:05.824: [pipewire] Error id:41 seq:1897 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:44:05.828: [camera-portal] Found device Overwatch
+18:44:05.828: [pipewire] Error id:32 seq:1927 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+18:44:30.043: [pipewire-camera] Removed device Overwatch
+18:47:52.258: [camera-portal] Found device Overwatch
+18:47:52.263: [camera-portal] Found device Overwatch
+18:47:52.263: [pipewire] Error id:41 seq:1990 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:00:26.071: [pipewire-camera] Removed device Overwatch
+19:01:07.752: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+19:01:11.409: [camera-portal] Found device Firefox
+19:01:11.420: [pipewire-camera] Removed device Firefox
+19:01:15.582: [camera-portal] Found device Firefox
+19:01:15.582: [pipewire] Error id:41 seq:2062 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:01:15.588: [camera-portal] Found device Firefox
+19:01:15.589: [pipewire] Error id:32 seq:2094 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:03:30.816: [pipewire-camera] Removed device Firefox
+19:03:41.398: [camera-portal] Found device Firefox
+19:04:35.820: [camera-portal] Found device Firefox
+19:04:35.821: [pipewire] Error id:41 seq:2169 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:04:35.828: [pipewire-camera] Removed device Firefox
+19:04:35.850: [camera-portal] Found device Firefox
+19:04:35.850: [pipewire] Error id:41 seq:2206 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:05:42.092: [pipewire-camera] Removed device Firefox
+19:05:43.304: [camera-portal] Found device Firefox
+19:05:43.311: [pipewire-camera] Removed device Firefox
+19:05:43.324: [camera-portal] Found device Firefox
+19:07:37.158: [pipewire-camera] Removed device Firefox
+19:07:38.781: [camera-portal] Found device Overwatch
+19:07:38.787: [camera-portal] Found device Overwatch
+19:07:39.818: [pipewire] Stream 0x5630865fdbd0 state: "streaming" (error: none)
+19:07:40.685: [pipewire] Stream 0x563086159920 state: "paused" (error: none)
+19:12:47.047: [pipewire-camera] Removed device Overwatch
+19:13:07.320: [camera-portal] Found device Overwatch
+19:13:07.325: [camera-portal] Found device Overwatch
+19:25:40.314: [pipewire-camera] Removed device Overwatch
+19:25:59.785: [pipewire] Stream 0x563086159920 state: "streaming" (error: none)
+19:26:02.068: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+19:26:36.836: [camera-portal] Found device Firefox
+19:27:23.048: [pipewire-camera] Removed device Firefox
+19:28:08.187: [camera-portal] Found device Firefox
+19:28:08.187: [pipewire] Error id:41 seq:2494 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:28:21.828: [pipewire-camera] Removed device Firefox
+19:28:32.222: [camera-portal] Found device Firefox
+19:29:10.227: [pipewire-camera] Removed device Firefox
+19:29:10.524: [camera-portal] Found device Firefox
+19:29:11.549: [pipewire-camera] Removed device Firefox
+19:29:11.878: [camera-portal] Found device Firefox
+19:29:11.879: [pipewire] Error id:41 seq:2609 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:29:26.605: [pipewire-camera] Removed device Firefox
+19:29:36.662: [camera-portal] Found device Firefox
+19:29:44.279: [pipewire-camera] Removed device Firefox
+19:29:44.350: [camera-portal] Found device Firefox
+19:29:44.351: [pipewire] Error id:41 seq:2691 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:29:44.939: [pipewire-camera] Removed device Firefox
+19:29:45.131: [camera-portal] Found device Firefox
+19:29:45.131: [pipewire] Error id:41 seq:2728 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:29:45.921: [pipewire-camera] Removed device Firefox
+19:29:46.022: [camera-portal] Found device Firefox
+19:29:47.237: [pipewire-camera] Removed device Firefox
+19:29:47.283: [camera-portal] Found device Firefox
+19:30:22.077: [pipewire-camera] Removed device Firefox
+19:30:22.227: [camera-portal] Found device Firefox
+19:30:22.227: [pipewire] Error id:41 seq:2843 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:30:22.774: [pipewire-camera] Removed device Firefox
+19:30:22.945: [camera-portal] Found device Firefox
+19:30:30.420: [pipewire-camera] Removed device Firefox
+19:30:36.871: [camera-portal] Found device Overwatch
+19:30:36.871: [pipewire] Error id:41 seq:2917 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+19:30:36.877: [camera-portal] Found device Overwatch
+19:30:37.485: [pipewire] Stream 0x5630865fdbd0 state: "streaming" (error: none)
+19:30:37.985: [pipewire] Stream 0x563086159920 state: "paused" (error: none)
+19:35:37.337: [camera-portal] Found device Chromium
+19:35:56.110: [pipewire-camera] Removed device Chromium
+19:38:40.127: [camera-portal] Found device Chromium
+19:38:40.186: [obs-browser: 'Browser'] Error: Access to XMLHttpRequest at 'https://events-nexus.streamelements.com/v1/5a63b9f0e386fe00019049dc/events' from origin 'https://streamelements.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. (https://streamelements.com/overlay/66e73ff50692bd83402f1e65/GALTirTy00G631vJOE1P:0)
+19:38:40.187: [obs-browser: 'Browser'] Error: widgetActivation reporting error:  AxiosError: Network Error (https://streamelements.com/overlay/assets/index-CGcYLGWT.js:10385)
+19:38:56.470: [pipewire-camera] Removed device Chromium
+19:48:52.843: [pipewire-camera] Removed device Overwatch
+19:54:43.229: [camera-portal] Found device Overwatch
+19:54:43.234: [camera-portal] Found device Overwatch
+20:04:34.985: [camera-portal] Found device Chromium
+20:04:51.330: [pipewire-camera] Removed device Chromium
+20:05:32.959: [pipewire-camera] Removed device Overwatch
+20:05:49.235: [pipewire] Stream 0x563086159920 state: "streaming" (error: none)
+20:05:49.718: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+20:05:57.339: [camera-portal] Found device Firefox
+20:08:30.916: [camera-portal] Found device kwin_wayland
+20:08:30.916: [pipewire] Error id:32 seq:3177 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:08:30.951: [pipewire-camera] Removed device kwin_wayland
+20:08:30.951: [pipewire-camera] Removed device plasmashell
+20:08:30.951: [camera-portal] Found device kwin_wayland
+20:08:30.951: [pipewire] Error id:24 seq:3183 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:08:30.952: [camera-portal] Found device plasmashell
+20:08:30.952: [pipewire] Error id:32 seq:3189 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:08:30.958: [pipewire-camera] Removed device kwin_wayland
+20:08:30.958: [pipewire-camera] Removed device plasmashell
+20:08:30.958: [camera-portal] Found device kwin_wayland
+20:08:30.958: [pipewire] Error id:32 seq:3195 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:08:30.958: [camera-portal] Found device plasmashell
+20:08:30.958: [pipewire] Error id:24 seq:3201 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:08:31.021: [camera-portal] Found device kwin_wayland
+20:08:31.023: [camera-portal] Found device kwin_wayland
+20:08:31.023: [pipewire] Error id:32 seq:3223 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:08:31.025: [camera-portal] Found device kwin_wayland
+20:08:31.025: [pipewire] Error id:47 seq:3230 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:08:31.029: [pipewire-camera] Removed device plasmashell
+20:08:31.029: [camera-portal] Found device plasmashell
+20:08:31.029: [camera-portal] Found device plasmashell
+20:08:31.029: [camera-portal] Found device plasmashell
+20:08:31.029: [pipewire] Error id:44 seq:3240 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:08:31.045: [camera-portal] Found device kwin_wayland
+20:08:31.047: [camera-portal] Found device kwin_wayland
+20:08:31.048: [camera-portal] Found device kwin_wayland
+20:08:31.062: [pipewire-camera] Removed device kwin_wayland
+20:08:31.062: [camera-portal] Found device kwin_wayland
+20:08:31.062: [camera-portal] Found device kwin_wayland
+20:08:31.062: [camera-portal] Found device kwin_wayland
+20:08:31.062: [camera-portal] Found device kwin_wayland
+20:08:31.062: [camera-portal] Found device kwin_wayland
+20:08:31.062: [camera-portal] Found device kwin_wayland
+20:08:31.062: [camera-portal] Found device kwin_wayland
+20:08:31.062: [camera-portal] Found device kwin_wayland
+20:08:31.067: [pipewire-camera] Removed device plasmashell
+20:08:31.068: [camera-portal] Found device plasmashell
+20:08:31.068: [camera-portal] Found device plasmashell
+20:08:31.068: [camera-portal] Found device plasmashell
+20:08:31.068: [camera-portal] Found device plasmashell
+20:08:31.068: [camera-portal] Found device plasmashell
+20:08:31.068: [camera-portal] Found device plasmashell
+20:08:31.068: [camera-portal] Found device plasmashell
+20:08:31.068: [camera-portal] Found device plasmashell
+20:08:31.068: [pipewire] Error id:32 seq:3305 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:08:52.899: [pipewire-camera] Removed device Firefox
+20:09:07.622: [camera-portal] Found device Firefox
+20:09:07.622: [pipewire] Error id:41 seq:3324 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:09:13.029: [pipewire-camera] Removed device Firefox
+20:09:33.977: [camera-portal] Found device Firefox
+20:10:00.930: [pipewire-camera] Removed device Firefox
+20:10:21.050: [camera-portal] Found device Firefox
+20:10:21.050: [pipewire] Error id:41 seq:3406 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:10:33.368: [camera-portal] Found device kwin_wayland
+20:10:33.376: [pipewire-camera] Removed device plasmashell
+20:10:33.376: [camera-portal] Found device plasmashell
+20:10:33.376: [pipewire] Error id:32 seq:3449 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:10:35.625: [camera-portal] Found device Overwatch
+20:10:35.625: [pipewire] Error id:34 seq:3466 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:10:35.631: [camera-portal] Found device Overwatch
+20:10:35.631: [pipewire] Error id:24 seq:3496 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:10:37.602: [pipewire] Stream 0x5630865fdbd0 state: "streaming" (error: none)
+20:10:38.118: [pipewire] Stream 0x563086159920 state: "paused" (error: none)
+20:30:21.393: [pipewire-camera] Removed device Overwatch
+20:34:55.826: [camera-portal] Found device Overwatch
+20:34:55.831: [camera-portal] Found device Overwatch
+20:34:55.831: [pipewire] Error id:34 seq:3561 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:52:30.812: [pipewire-camera] Removed device Overwatch
+20:52:48.835: [pipewire] Stream 0x563086159920 state: "streaming" (error: none)
+20:52:49.351: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+20:52:50.604: [pipewire-camera] Removed device Firefox
+20:52:50.648: [camera-portal] Found device Firefox
+20:54:19.496: [pipewire-camera] Removed device Firefox
+20:54:20.565: [camera-portal] Found device Firefox
+20:54:42.006: [pipewire-camera] Removed device Firefox
+20:54:42.086: [camera-portal] Found device Firefox
+20:54:42.086: [pipewire] Error id:41 seq:3672 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:55:22.528: [camera-portal] Found device Firefox
+20:55:22.528: [pipewire] Error id:34 seq:3708 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:55:55.957: [pipewire-camera] Removed device Firefox
+20:56:01.053: [camera-portal] Found device Firefox
+20:56:01.053: [pipewire] Error id:34 seq:3784 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:56:06.593: [pipewire-camera] Removed device Firefox
+20:56:07.206: [camera-portal] Found device Firefox
+20:56:07.206: [pipewire] Error id:34 seq:3823 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:56:09.160: [pipewire-camera] Removed device Firefox
+20:56:22.038: [camera-portal] Found device Firefox
+20:56:22.038: [pipewire] Error id:34 seq:3860 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:56:40.238: [camera-portal] Found device Firefox
+20:56:40.246: [pipewire-camera] Removed device Firefox
+20:56:40.256: [camera-portal] Found device Firefox
+20:56:40.257: [pipewire] Error id:41 seq:3937 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:57:09.467: [pipewire-camera] Removed device Firefox
+20:57:10.950: [camera-portal] Found device Firefox
+20:57:10.957: [pipewire-camera] Removed device Firefox
+20:57:10.985: [camera-portal] Found device Firefox
+20:57:10.986: [pipewire] Error id:41 seq:4042 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:57:45.379: [pipewire-camera] Removed device Firefox
+20:57:48.713: [camera-portal] Found device Firefox
+20:57:48.713: [pipewire] Error id:41 seq:4079 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+20:57:48.720: [pipewire-camera] Removed device Firefox
+20:57:48.744: [camera-portal] Found device Firefox
+20:58:17.651: [pipewire-camera] Removed device Firefox
+20:58:18.862: [camera-portal] Found device Firefox
+20:58:58.631: [pipewire-camera] Removed device Firefox
+20:58:59.315: [camera-portal] Found device Firefox
+20:59:51.448: [pipewire-camera] Removed device Firefox
+21:00:17.017: [camera-portal] Found device Firefox
+21:00:24.177: [pipewire-camera] Removed device Firefox
+21:00:47.399: [camera-portal] Found device Firefox
+21:01:06.664: [pipewire-camera] Removed device Firefox
+21:01:18.418: [camera-portal] Found device Firefox
+21:01:18.418: [pipewire] Error id:41 seq:4311 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:01:47.208: [pipewire-camera] Removed device Firefox
+21:02:10.854: [camera-portal] Found device Firefox
+21:02:10.854: [pipewire] Error id:41 seq:4352 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:02:13.507: [pipewire-camera] Removed device kwin_wayland
+21:02:13.507: [pipewire-camera] Removed device plasmashell
+21:02:13.507: [camera-portal] Found device kwin_wayland
+21:02:13.507: [pipewire] Error id:32 seq:4384 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:02:13.509: [camera-portal] Found device plasmashell
+21:02:13.624: [pipewire-camera] Removed device kwin_wayland
+21:02:13.624: [camera-portal] Found device kwin_wayland
+21:02:13.625: [pipewire] Error id:32 seq:4404 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:02:13.629: [pipewire-camera] Removed device plasmashell
+21:02:13.629: [camera-portal] Found device plasmashell
+21:02:13.629: [pipewire] Error id:47 seq:4410 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:02:13.653: [pipewire-camera] Removed device kwin_wayland
+21:02:13.653: [pipewire-camera] Removed device plasmashell
+21:02:13.653: [camera-portal] Found device kwin_wayland
+21:02:13.653: [pipewire] Error id:47 seq:4424 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:02:13.654: [camera-portal] Found device plasmashell
+21:02:16.138: [camera-portal] Found device Overwatch
+21:02:16.143: [camera-portal] Found device Overwatch
+21:02:16.143: [pipewire] Error id:24 seq:4477 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:02:45.968: [pipewire] Stream 0x5630865fdbd0 state: "streaming" (error: none)
+21:02:46.585: [pipewire] Stream 0x563086159920 state: "paused" (error: none)
+21:04:19.938: [camera-portal] Found device Chromium
+21:04:36.282: [pipewire-camera] Removed device Chromium
+21:14:55.995: [pipewire-camera] Removed device Overwatch
+21:15:11.651: [pipewire] Stream 0x563086159920 state: "streaming" (error: none)
+21:15:15.301: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+21:15:17.040: [pipewire-camera] Removed device Firefox
+21:15:25.762: [camera-portal] Found device Firefox
+21:15:25.762: [pipewire] Error id:41 seq:4547 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:15:51.117: [pipewire-camera] Removed device Firefox
+21:15:58.625: [camera-portal] Found device Firefox
+21:15:58.625: [pipewire] Error id:41 seq:4588 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:16:43.702: [pipewire-camera] Removed device Firefox
+21:16:54.235: [camera-portal] Found device Firefox
+21:16:54.235: [pipewire] Error id:41 seq:4621 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:16:56.301: [camera-portal] Found device Overwatch
+21:16:56.308: [camera-portal] Found device Overwatch
+21:16:56.309: [pipewire] Error id:34 seq:4702 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:17:28.725: [pipewire-camera] Removed device Firefox
+21:17:42.201: [pipewire] Stream 0x5630865fdbd0 state: "streaming" (error: none)
+21:17:43.535: [pipewire] Stream 0x563086159920 state: "paused" (error: none)
+21:32:02.261: [pipewire-camera] Removed device Overwatch
+21:32:19.501: [pipewire] Stream 0x563086159920 state: "streaming" (error: none)
+21:32:22.651: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+21:32:37.633: [camera-portal] Found device Firefox
+21:32:37.634: [pipewire] Error id:34 seq:4741 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:32:41.429: [pipewire-camera] Removed device kwin_wayland
+21:32:41.429: [pipewire-camera] Removed device plasmashell
+21:32:41.429: [camera-portal] Found device kwin_wayland
+21:32:41.429: [pipewire] Error id:32 seq:4777 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:32:41.443: [pipewire-camera] Removed device kwin_wayland
+21:32:41.443: [camera-portal] Found device kwin_wayland
+21:32:41.444: [pipewire] Error id:32 seq:4783 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:32:41.445: [camera-portal] Found device plasmashell
+21:34:00.774: [pipewire-camera] Removed device kwin_wayland
+21:34:00.774: [camera-portal] Found device kwin_wayland
+21:34:00.774: [pipewire] Error id:32 seq:4826 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:34:00.774: [pipewire-camera] Removed device plasmashell
+21:34:00.775: [camera-portal] Found device plasmashell
+21:34:00.775: [pipewire] Error id:47 seq:4832 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:34:00.784: [pipewire-camera] Removed device kwin_wayland
+21:34:00.785: [pipewire-camera] Removed device plasmashell
+21:34:00.785: [camera-portal] Found device kwin_wayland
+21:34:00.785: [pipewire] Error id:47 seq:4838 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:34:00.786: [camera-portal] Found device plasmashell
+21:34:00.786: [pipewire] Error id:32 seq:4844 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:39:40.976: [camera-portal] Found device Overwatch
+21:39:40.976: [pipewire] Error id:41 seq:4861 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:39:40.981: [camera-portal] Found device Overwatch
+21:39:41.218: [pipewire] Stream 0x5630865fdbd0 state: "streaming" (error: none)
+21:39:42.751: [pipewire] Stream 0x563086159920 state: "paused" (error: none)
+21:39:56.563: [camera-portal] Found device Chromium
+21:39:56.716: [camera-portal] Found device Chromium
+21:40:17.760: [pipewire-camera] Removed device Chromium
+21:40:29.097: [camera-portal] Found device Chromium
+21:40:29.269: [camera-portal] Found device Chromium
+21:40:45.324: [pipewire-camera] Removed device Chromium
+21:49:03.139: [pipewire-camera] Removed device Overwatch
+21:49:12.551: [pipewire] Stream 0x563086159920 state: "streaming" (error: none)
+21:49:20.868: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+21:49:27.295: [camera-portal] Found device Firefox
+21:49:42.472: [pipewire-camera] Removed device Firefox
+21:49:46.155: [camera-portal] Found device Firefox
+21:49:46.155: [pipewire] Error id:24 seq:5094 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:52:57.387: [camera-portal] Found device Overwatch
+21:52:57.388: [pipewire] Error id:34 seq:5129 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+21:52:57.392: [camera-portal] Found device Overwatch
+21:53:18.018: [pipewire] Stream 0x5630865fdbd0 state: "streaming" (error: none)
+21:53:18.801: [pipewire] Stream 0x563086159920 state: "paused" (error: none)
+22:04:11.529: [pipewire-camera] Removed device Overwatch
+22:04:29.785: [pipewire] Stream 0x563086159920 state: "streaming" (error: none)
+22:04:30.268: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+22:04:42.656: [camera-portal] Found device Firefox
+22:04:42.665: [pipewire-camera] Removed device Firefox
+22:04:42.681: [camera-portal] Found device Firefox
+22:05:33.989: [pipewire-camera] Removed device Firefox
+22:05:53.480: [camera-portal] Found device Firefox
+22:05:53.480: [pipewire] Error id:41 seq:5276 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+22:06:32.000: [pipewire-camera] Removed device Firefox
+22:06:32.222: [camera-portal] Found device Firefox
+22:06:32.222: [pipewire] Error id:41 seq:5317 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+22:06:33.342: [pipewire-camera] Removed device Firefox
+22:06:33.414: [camera-portal] Found device Firefox
+22:06:33.414: [pipewire] Error id:41 seq:5354 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+22:06:34.439: [pipewire-camera] Removed device Firefox
+22:06:34.795: [camera-portal] Found device Firefox
+22:06:34.796: [pipewire] Error id:41 seq:5391 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+22:06:38.674: [pipewire-camera] Removed device Firefox
+22:06:44.998: [camera-portal] Found device Firefox
+22:07:43.002: [pipewire-camera] Removed device Firefox
+22:07:43.362: [camera-portal] Found device Firefox
+22:10:47.251: [pipewire] Stream 0x5630865fdbd0 state: "streaming" (error: none)
+22:10:47.685: [pipewire] Stream 0x563086159920 state: "paused" (error: none)
+22:11:16.244: [camera-portal] Found device Overwatch
+22:11:16.250: [camera-portal] Found device Overwatch
+22:11:16.250: [pipewire] Error id:34 seq:5536 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+22:11:56.657: [pipewire-camera] Removed device Revolution Idle.exe
+22:11:58.579: [pipewire-camera] Removed device FMOD Ex App
+22:30:09.950: [pipewire-camera] Removed device Overwatch
+22:30:27.768: [pipewire] Stream 0x563086159920 state: "streaming" (error: none)
+22:30:33.551: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+22:30:40.820: [camera-portal] Found device Firefox
+22:31:14.994: [pipewire-camera] Removed device Firefox
+22:31:15.982: [camera-portal] Found device Firefox
+22:31:15.989: [pipewire-camera] Removed device Firefox
+22:31:16.001: [camera-portal] Found device Firefox
+22:31:41.334: [pipewire-camera] Removed device Firefox
+22:31:41.861: [camera-portal] Found device Firefox
+22:35:10.766: [pipewire-camera] Removed device Firefox
+22:35:17.154: [camera-portal] Found device Firefox
+22:35:17.155: [pipewire] Error id:34 seq:5749 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+22:36:40.325: [camera-portal] Found device Overwatch
+22:36:40.331: [camera-portal] Found device Overwatch
+22:36:40.331: [pipewire] Error id:22 seq:5818 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+22:36:42.068: [pipewire] Stream 0x5630865fdbd0 state: "streaming" (error: none)
+22:36:42.518: [pipewire] Stream 0x563086159920 state: "paused" (error: none)
+22:56:10.136: [pipewire-camera] Removed device Overwatch
+22:57:25.585: [rtmp stream: 'multi-output'] User stopped the stream
+22:57:25.585: [rtmp stream: 'multi-output'] User stopped the stream
+22:57:25.595: Output 'multi-output': stopping
+22:57:25.595: Output 'multi-output': stopping
+22:57:25.595: Output 'multi-output': Total frames output: 923597
+22:57:25.595: Output 'multi-output': Total frames output: 923597
+22:57:25.595: Output 'multi-output': Total drawn frames: 923666 (923667 attempted)
+22:57:25.595: Output 'multi-output': Total drawn frames: 923705 (923706 attempted)
+22:57:25.595: Output 'multi-output': Number of lagged frames due to rendering lag/stalls: 1 (0.0%)
+22:57:25.595: Output 'multi-output': Number of lagged frames due to rendering lag/stalls: 1 (0.0%)
+22:57:25.595: [obs-multi-rtmp] Release output while it is active.
+22:57:25.595: [obs-multi-rtmp] Release output while it is active.
+22:57:25.595: [rtmp stream: 'multi-output'] Freeing 1 remaining packets
+22:57:25.595: [rtmp stream: 'multi-output'] Freeing 1 remaining packets
+22:57:26.271: [rtmp stream: 'rtmp multitrack video'] User stopped the stream
+22:57:26.271: Output 'rtmp multitrack video': stopping
+22:57:26.271: Output 'rtmp multitrack video': Total frames output: 3240260 (3240712 attempted)
+22:57:26.271: Output 'rtmp multitrack video': Total drawn frames: 925984 (925986 attempted)
+22:57:26.271: Output 'rtmp multitrack video': Number of lagged frames due to rendering lag/stalls: 2 (0.0%)
+22:57:26.271: Output 'rtmp multitrack video': Number of dropped frames due to insufficient bandwidth/connection stalls: 452 (0.0%)
+22:57:26.271: Video stopped, number of skipped frames due to encoding lag: 2/925933 (0.0%)
+22:57:26.272: ==== Streaming Stop ================================================
+22:57:26.273: Video stopped, number of skipped frames due to encoding lag: 2/925933 (0.0%)
+22:57:26.273: Video stopped, number of skipped frames due to encoding lag: 2/925933 (0.0%)
+22:57:26.274: Video stopped, number of skipped frames due to encoding lag: 2/925933 (0.0%)
+22:57:26.274: Video stopped, number of skipped frames due to encoding lag: 2/925933 (0.0%)
+22:57:26.275: libfdk_aac encoder destroyed
+22:57:26.276: ==== Streaming Stop ================================================
+22:57:36.390: [camera-portal] Found device Firefox
+22:57:36.390: [pipewire] Error id:22 seq:5854 res:-2 (No such file or directory): enum params id:16 (Spa:Enum:ParamId:ProcessLatency) failed
+22:57:36.397: [pipewire-camera] Removed device Firefox
+22:57:36.413: [camera-portal] Found device Firefox
+22:57:45.539: ==== Shutting down ==================================================
+22:57:45.553: QMetaObject::invokeMethod: No such method VolumeMeter::onSourceDestroyed()
+22:57:45.553: pulse-input: Stopped recording from 'alsa_output.usb-MOTU_M2_M2MA089BTX-00.HiFi__Line__sink.monitor'
+22:57:45.553: pulse-input: Got 632750 packets with 759300000 frames
+22:57:45.553: Deduplication logic stopped.
+22:57:45.553: QMetaObject::invokeMethod: No such method VolumeMeter::onSourceDestroyed()
+22:57:45.553: pulse-input: Stopped recording from 'alsa_input.usb-MOTU_M2_M2MA089BTX-00.HiFi__Mic1__source'
+22:57:45.553: pulse-input: Got 632797 packets with 759356400 frames
+22:57:45.553: [pipewire] Stream 0x563086159920 state: "unconnected" (error: none)
+22:57:45.555: [pipewire-camera] Removed device OBS
+22:57:45.555: [pipewire] Stream 0x7fe1b400abd0 state: "paused" (error: none)
+22:57:45.555: [pipewire] Stream 0x7fe1b400abd0 state: "unconnected" (error: none)
+22:57:45.556: [pipewire] Stream 0x5630865fdbd0 state: "paused" (error: none)
+22:57:45.556: [pipewire] Stream 0x5630865fdbd0 state: "unconnected" (error: none)
+22:57:45.557: QMetaObject::invokeMethod: No such method VolumeMeter::onSourceDestroyed()
+22:57:45.579: All scene data cleared
+22:57:45.579: ------------------------------------------------
+22:57:45.581: [obs-multi-rtmp] Save 2 targets, 0 video configs, 0 audio configs
+22:57:45.581: [obs-multi-rtmp] Save config into /home/lymee/.config/obs-studio/basic/profiles/Untitled/obs-multi-rtmp.json
+22:57:45.587: Tried to call obs_frontend_remove_event_callback with no callbacks!
+22:57:45.643: [obs-websocket] [obs_module_unload] Shutting down...
+22:57:45.643: Tried to call obs_frontend_remove_event_callback with no callbacks!
+22:57:45.643: [obs-websocket] [obs_module_unload] Finished shutting down.
+22:57:45.676: [Scripting] Total detached callbacks: 0
+22:57:45.676: Freeing OBS context data
+22:57:45.712: == Profiler Results =============================
+22:57:45.712: run_program_init: 419.157 ms
+22:57:45.712:  ┣OBSApp::AppInit: 11.571 ms
+22:57:45.712:  ┃ ┗OBSApp::InitLocale: 1.39 ms
+22:57:45.712:  ┗OBSApp::OBSInit: 363.434 ms
+22:57:45.712:    ┣obs_startup: 1.118 ms
+22:57:45.712:    ┗OBSBasic::OBSInit: 334.981 ms
+22:57:45.712:      ┣OBSBasic::InitBasicConfig: 0.307 ms
+22:57:45.712:      ┣OBSBasic::ResetAudio: 0.093 ms
+22:57:45.712:      ┣OBSBasic::ResetVideo: 93.756 ms
+22:57:45.712:      ┃ ┗obs_init_graphics: 92.609 ms
+22:57:45.712:      ┃   ┗shader compilation: 63.18 ms
+22:57:45.712:      ┣OBSBasic::InitOBSCallbacks: 0.002 ms
+22:57:45.712:      ┣OBSBasic::InitHotkeys: 0.02 ms
+22:57:45.712:      ┣obs_load_all_modules2: 161.211 ms
+22:57:45.712:      ┃ ┣obs_init_module(decklink-captions.so): 0 ms
+22:57:45.712:      ┃ ┣obs_init_module(decklink-output-ui.so): 0 ms
+22:57:45.712:      ┃ ┣obs_init_module(decklink.so): 0.043 ms
+22:57:45.712:      ┃ ┣obs_init_module(frontend-tools.so): 44.158 ms
+22:57:45.712:      ┃ ┣obs_init_module(image-source.so): 0.003 ms
+22:57:45.712:      ┃ ┣obs_init_module(linux-alsa.so): 0.001 ms
+22:57:45.712:      ┃ ┣obs_init_module(linux-capture.so): 0 ms
+22:57:45.712:      ┃ ┣obs_init_module(linux-jack.so): 0.001 ms
+22:57:45.712:      ┃ ┣obs_init_module(linux-pipewire.so): 6.695 ms
+22:57:45.712:      ┃ ┣obs_init_module(linux-pulseaudio.so): 0.001 ms
+22:57:45.712:      ┃ ┣obs_init_module(linux-v4l2.so): 1.802 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-browser.so): 0.027 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-ffmpeg.so): 7.271 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-filters.so): 0.008 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-libfdk.so): 0.001 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-multi-rtmp.so): 3.955 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-nvenc.so): 0.046 ms
+22:57:45.712:      ┃ ┃ ┗nvenc_check: 0.039 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-outputs.so): 0.003 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-qsv11.so): 3.929 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-transitions.so): 0.003 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-vst.so): 0.001 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-webrtc.so): 0.002 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-websocket.so): 3.193 ms
+22:57:45.712:      ┃ ┣obs_init_module(obs-x264.so): 0.001 ms
+22:57:45.712:      ┃ ┣obs_init_module(rtmp-services.so): 1.037 ms
+22:57:45.712:      ┃ ┣obs_init_module(text-freetype2.so): 0.011 ms
+22:57:45.712:      ┃ ┗obs_init_module(vlc-video.so): 1.043 ms
+22:57:45.712:      ┣OBSBasic::InitService: 2.851 ms
+22:57:45.712:      ┣OBSBasic::ResetOutputs: 3.882 ms
+22:57:45.712:      ┣OBSBasic::CreateHotkeys: 0.088 ms
+22:57:45.712:      ┣OBSBasic::InitPrimitives: 0.038 ms
+22:57:45.712:      ┗OBSBasic::Load: 25.118 ms
+22:57:45.712: obs_hotkey_thread(25 ms): min=0 ms, median=0 ms, max=0.773 ms, 99th percentile=0.001 ms, 100% below 25 ms
+22:57:45.712: audio_thread(Audio): min=0.005 ms, median=0.202 ms, max=6.724 ms, 99th percentile=0.431 ms
+22:57:45.712:  ┗receive_audio: min=0.001 ms, median=0.177 ms, max=1.804 ms, 99th percentile=0.269 ms
+22:57:45.712:    ┣buffer_audio: min=0 ms, median=0 ms, max=0.182 ms, 99th percentile=0.001 ms
+22:57:45.712:    ┗do_encode: min=0.059 ms, median=0.175 ms, max=1.802 ms, 99th percentile=0.267 ms
+22:57:45.712:      ┣encode(multitrack video live audio 0): min=0.055 ms, median=0.161 ms, max=1.684 ms, 99th percentile=0.239 ms
+22:57:45.712:      ┗send_packet: min=0 ms, median=0.004 ms, max=1.568 ms, 99th percentile=0.018 ms, 2.99509 calls per parent call
+22:57:45.712: obs_graphics_thread(16.6667 ms): min=0.041 ms, median=0.442 ms, max=91.458 ms, 99th percentile=0.814 ms, 99.9987% below 16.667 ms
+22:57:45.712:  ┣tick_sources: min=0 ms, median=0.007 ms, max=22.557 ms, 99th percentile=0.015 ms
+22:57:45.712:  ┣output_frame: min=0.033 ms, median=0.34 ms, max=7.657 ms, 99th percentile=0.634 ms
+22:57:45.712:  ┃ ┗gs_context(video->graphics): min=0.011 ms, median=0.041 ms, max=5.755 ms, 99th percentile=0.194 ms, 5.87704 calls per parent call
+22:57:45.712:  ┃   ┣render_video: min=0.002 ms, median=0.019 ms, max=5.308 ms, 99th percentile=0.156 ms
+22:57:45.712:  ┃   ┃ ┣render_main_texture: min=0.002 ms, median=0.005 ms, max=2.305 ms, 99th percentile=0.153 ms
+22:57:45.712:  ┃   ┃ ┣render_output_texture: min=0.002 ms, median=0.004 ms, max=3.134 ms, 99th percentile=0.012 ms, 0.829799 calls per parent call
+22:57:45.712:  ┃   ┃ ┣render_convert_texture: min=0.004 ms, median=0.007 ms, max=2.166 ms, 99th percentile=0.022 ms, 0.829799 calls per parent call
+22:57:45.712:  ┃   ┃ ┗output_gpu_encoders: min=0 ms, median=0.001 ms, max=0.815 ms, 99th percentile=0.002 ms, 0.829799 calls per parent call
+22:57:45.712:  ┃   ┗gs_flush: min=0.001 ms, median=0.018 ms, max=3.772 ms, 99th percentile=0.05 ms
+22:57:45.712:  ┗render_displays: min=0.001 ms, median=0.079 ms, max=91.371 ms, 99th percentile=0.221 ms
+22:57:45.712: obs_gpu_encode_thread(16.6667 ms): min=0.109 ms, median=0.476 ms, max=40.245 ms, 99th percentile=0.855 ms, 99.999% below 16.667 ms
+22:57:45.712:  ┣gpu_encode_frame: min=0.096 ms, median=0.458 ms, max=40.218 ms, 99th percentile=0.833 ms
+22:57:45.712:  ┗send_packet: min=0 ms, median=0.004 ms, max=1.504 ms, 99th percentile=0.024 ms, 2.99506 calls per parent call
+22:57:45.712: obs_gpu_encode_thread(16.6667 ms): min=0.101 ms, median=0.383 ms, max=40.2 ms, 99th percentile=0.692 ms, 99.999% below 16.667 ms
+22:57:45.712:  ┣gpu_encode_frame: min=0.094 ms, median=0.376 ms, max=40.192 ms, 99th percentile=0.683 ms
+22:57:45.712:  ┗send_packet: min=0.001 ms, median=0.005 ms, max=0.541 ms, 99th percentile=0.022 ms
+22:57:45.712: obs_gpu_encode_thread(16.6667 ms): min=0 ms, median=0.127 ms, max=33.872 ms, 99th percentile=0.784 ms, 99.9996% below 16.667 ms
+22:57:45.712:  ┣gpu_encode_frame: min=0.097 ms, median=0.516 ms, max=33.866 ms, 99th percentile=0.849 ms, 0.500001 calls per parent call
+22:57:45.712:  ┗send_packet: min=0 ms, median=0.003 ms, max=1.011 ms, 99th percentile=0.021 ms, 0.499997 calls per parent call
+22:57:45.712: obs_gpu_encode_thread(16.6667 ms): min=0 ms, median=0.121 ms, max=33.673 ms, 99th percentile=0.534 ms, 99.9996% below 16.667 ms
+22:57:45.712:  ┣gpu_encode_frame: min=0.084 ms, median=0.334 ms, max=33.663 ms, 99th percentile=0.58 ms, 0.500001 calls per parent call
+22:57:45.712:  ┗send_packet: min=0.001 ms, median=0.003 ms, max=0.465 ms, 99th percentile=0.014 ms, 0.499997 calls per parent call
+22:57:45.712: obs_gpu_encode_thread(16.6667 ms): min=0 ms, median=0.129 ms, max=33.762 ms, 99th percentile=0.623 ms, 99.9996% below 16.667 ms
+22:57:45.712:  ┣gpu_encode_frame: min=0.086 ms, median=0.41 ms, max=33.754 ms, 99th percentile=0.675 ms, 0.500001 calls per parent call
+22:57:45.712:  ┗send_packet: min=0 ms, median=0.005 ms, max=1.645 ms, 99th percentile=0.03 ms, 0.499997 calls per parent call
+22:57:45.712: =================================================
+22:57:45.712: == Profiler Time Between Calls ==================
+22:57:45.712: obs_hotkey_thread(25 ms): min=25.004 ms, median=25.056 ms, max=30.347 ms, 99.9474% within ±2% of 25 ms (0% lower, 0.0525722% higher)
+22:57:45.712: obs_graphics_thread(16.6667 ms): min=1.46 ms, median=16.667 ms, max=91.462 ms, 99.8793% within ±2% of 16.667 ms (0.0598316% lower, 0.060885% higher)
+22:57:45.712: obs_gpu_encode_thread(16.6667 ms): min=3.152 ms, median=16.667 ms, max=40.479 ms, 99.7354% within ±2% of 16.667 ms (0.132947% lower, 0.131651% higher)
+22:57:45.712: obs_gpu_encode_thread(16.6667 ms): min=2.561 ms, median=16.667 ms, max=40.494 ms, 99.6293% within ±2% of 16.667 ms (0.185111% lower, 0.185543% higher)
+22:57:45.712: obs_gpu_encode_thread(16.6667 ms): min=0.001 ms, median=16.667 ms, max=40.502 ms, 99.4894% within ±2% of 16.667 ms (0.255742% lower, 0.254878% higher)
+22:57:45.712: obs_gpu_encode_thread(16.6667 ms): min=0.001 ms, median=16.666 ms, max=40.506 ms, 99.3269% within ±2% of 16.667 ms (0.338902% lower, 0.33415% higher)
+22:57:45.712: obs_gpu_encode_thread(16.6667 ms): min=0.001 ms, median=16.666 ms, max=40.511 ms, 99.1252% within ±2% of 16.667 ms (0.441177% lower, 0.433617% higher)
+22:57:45.712: =================================================
+22:57:45.733: Number of memory leaks: 14

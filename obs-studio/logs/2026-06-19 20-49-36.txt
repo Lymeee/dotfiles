@@ -1,0 +1,641 @@
+20:49:36.133: Platform: Wayland
+20:49:36.133: CPU Name: AMD Ryzen 7 9800X3D 8-Core Processor
+20:49:36.133: CPU Speed: 5317.524MHz
+20:49:36.133: Physical Cores: 8, Logical Cores: 16
+20:49:36.133: Physical Memory: 31729MB Total, 20476MB Free
+20:49:36.133: Kernel Version: Linux 7.0.11-zen1-1-zen
+20:49:36.133: Distribution: "Arch Linux" Unknown
+20:49:36.133: Desktop Environment: KDE (KDE)
+20:49:36.133: Session Type: wayland
+20:49:36.134: Current Date/Time: 2026-06-19, 08:49:36 PM
+20:49:36.134: Browser Hardware Acceleration: true
+20:49:36.134: Qt Version: 6.11.1 (runtime), 6.11.1 (compiled)
+20:49:36.134: Portable mode: false
+20:49:36.160: OBS 32.1.2 (linux)
+20:49:36.160: ---------------------------------
+20:49:36.161: ---------------------------------
+20:49:36.161: audio settings reset:
+20:49:36.161: 	samples per sec: 48000
+20:49:36.161: 	speakers:        2
+20:49:36.161: 	max buffering:   960 milliseconds
+20:49:36.161: 	buffering type:  dynamically increasing
+20:49:36.162: ---------------------------------
+20:49:36.162: Initializing OpenGL...
+20:49:36.162: Using EGL/Wayland
+20:49:36.165: Initialized EGL 1.5
+20:49:36.172: Loading up OpenGL on adapter AMD AMD Radeon RX 9070 XT (radeonsi, gfx1201, ACO, DRM 3.64, 7.0.11-zen1-1-zen)
+20:49:36.172: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 26.1.2-arch1.1, shading language 4.60
+20:49:36.187: ---------------------------------
+20:49:36.187: video settings reset:
+20:49:36.187: 	base resolution:   2560x1440
+20:49:36.187: 	output resolution: 2560x1440
+20:49:36.187: 	downscale filter:  Lanczos
+20:49:36.187: 	fps:               60/1
+20:49:36.187: 	format:            NV12
+20:49:36.187: 	YUV mode:          Rec. 709/Partial
+20:49:36.187: NV12 texture support enabled
+20:49:36.187: P010 texture support not available
+20:49:36.188: Audio monitoring device:
+20:49:36.188: 	name: Default
+20:49:36.188: 	id: default
+20:49:36.190: ---------------------------------
+20:49:36.191: Failed to load 'en-US' text for module: 'decklink-captions.so'
+20:49:36.193: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+20:49:36.193: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+20:49:36.193: Failed to initialize module 'decklink.so'
+20:49:36.281: [pipewire] Available capture sources:
+20:49:36.281: [pipewire]     - Monitor source
+20:49:36.281: [pipewire]     - Window source
+20:49:36.284: v4l2loopback not installed, virtual camera not registered
+20:49:36.287: [obs-browser]: Version 2.26.8
+20:49:36.287: [obs-browser]: CEF Version 127.0.6533.120 (runtime), 127.0.0-6533-fix-stutter-and-osr-extra-info.3042+g176b09c+chromium-127.0.6533.120 (compiled)
+20:49:36.296: VAAPI: API version 1.23
+20:49:36.296: FFmpeg VAAPI H264 encoding supported
+20:49:36.298: FFmpeg VAAPI AV1 encoding supported
+20:49:36.300: FFmpeg VAAPI HEVC encoding supported
+20:49:36.303: os_dlopen(libnvidia-encode.so.1->libnvidia-encode.so.1): libnvidia-encode.so.1: cannot open shared object file: No such file or directory
+20:49:36.303: 
+20:49:36.303: NVENC not supported
+20:49:36.303: Failed to initialize module 'obs-nvenc.so'
+20:49:36.316: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.7.3 | RPC Version: 1)
+20:49:36.316: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.11.1 | Qt version (run-time): 6.11.1
+20:49:36.316: [obs-websocket] [obs_module_load] Linked ASIO Version: 103800
+20:49:36.320: [obs-websocket] [obs_module_load] Module loaded.
+20:49:36.324: [vlc-video]: VLC 3.0.23 Vetinari found, VLC video source enabled
+20:49:36.324: ---------------------------------
+20:49:36.324:   Loaded Modules:
+20:49:36.324:     vlc-video.so
+20:49:36.324:     text-freetype2.so
+20:49:36.324:     rtmp-services.so
+20:49:36.324:     obs-x264.so
+20:49:36.324:     obs-websocket.so
+20:49:36.324:     obs-webrtc.so
+20:49:36.324:     obs-vst.so
+20:49:36.324:     obs-transitions.so
+20:49:36.324:     obs-qsv11.so
+20:49:36.324:     obs-outputs.so
+20:49:36.324:     obs-libfdk.so
+20:49:36.324:     obs-filters.so
+20:49:36.324:     obs-ffmpeg.so
+20:49:36.324:     obs-browser.so
+20:49:36.324:     linux-v4l2.so
+20:49:36.324:     linux-pulseaudio.so
+20:49:36.324:     linux-pipewire.so
+20:49:36.324:     linux-jack.so
+20:49:36.324:     linux-capture.so
+20:49:36.324:     linux-alsa.so
+20:49:36.324:     image-source.so
+20:49:36.324:     frontend-tools.so
+20:49:36.324:     decklink-output-ui.so
+20:49:36.324:     decklink-captions.so
+20:49:36.324: ---------------------------------
+20:49:36.324: ---------------------------------
+20:49:36.324: Available Encoders:
+20:49:36.324:   Video Encoders:
+20:49:36.324: 	- ffmpeg_svt_av1 (SVT-AV1)
+20:49:36.324: 	- ffmpeg_aom_av1 (AOM AV1)
+20:49:36.324: 	- ffmpeg_vaapi_tex (FFmpeg VAAPI H.264)
+20:49:36.324: 	- av1_ffmpeg_vaapi_tex (FFmpeg VAAPI AV1)
+20:49:36.324: 	- hevc_ffmpeg_vaapi_tex (FFmpeg VAAPI HEVC)
+20:49:36.324: 	- obs_x264 (x264)
+20:49:36.324:   Audio Encoders:
+20:49:36.324: 	- ffmpeg_aac (FFmpeg AAC)
+20:49:36.324: 	- ffmpeg_opus (FFmpeg Opus)
+20:49:36.324: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+20:49:36.324: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+20:49:36.324: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+20:49:36.324: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+20:49:36.324: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+20:49:36.324: 	- libfdk_aac (libfdk AAC)
+20:49:36.324: ==== Startup complete ===============================================
+20:49:36.354: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")
+20:49:36.354: All scene data cleared
+20:49:36.354: ------------------------------------------------
+20:49:36.357: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+20:49:36.357: Deduplication logic is being applied to all monitored sources.
+20:49:36.357: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.6) 15.0.0'
+20:49:36.357: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+20:49:36.357: pulse-input: Started recording from 'alsa_output.usb-MOTU_M2_M2MA089BTX-00.HiFi__Line__sink.monitor' (default)
+20:49:36.357: [Loaded global audio device]: 'Desktop Audio'
+20:49:36.357: pulse-input: Server name: 'PulseAudio (on PipeWire 1.6.6) 15.0.0'
+20:49:36.357: pulse-input: Audio format: float32le, 48000 Hz, 1 channels
+20:49:36.357: pulse-input: Started recording from 'alsa_input.usb-MOTU_M2_M2MA089BTX-00.HiFi__Mic1__source' (default)
+20:49:36.357: [Loaded global audio device]: 'Mic/Aux'
+20:49:36.357:     - filter: 'Noise Suppression' (noise_suppress_filter_v2)
+20:49:36.357: PipeWire initialized
+20:49:36.358: PipeWire initialized
+20:49:36.359: Switched to scene 'Scene'
+20:49:36.359: ------------------------------------------------
+20:49:36.359: Loaded scenes:
+20:49:36.359: - scene 'Scene':
+20:49:36.359:     - source: 'Screen Capture (PipeWire)' (pipewire-screen-capture-source)
+20:49:36.359:     - source: 'Video Capture Device (PipeWire) (BETA)' (pipewire-camera-source)
+20:49:36.359:     - source: 'Deadlock' (pipewire-screen-capture-source)
+20:49:36.359:     - source: 'Browser' (browser_source)
+20:49:36.359:     - source: 'Count' (text_ft2_source_v2)
+20:49:36.359: ------------------------------------------------
+20:49:36.374: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+20:49:36.374: Deduplication logic is being applied to all monitored sources.
+20:49:36.403: [camera-portal] Successfully accessed cameras
+20:49:36.403: [pipewire] Screencast session created
+20:49:36.403: [pipewire] Screencast session created
+20:49:36.420: [pipewire] Server version: 1.6.6
+20:49:36.420: [pipewire] Library version: 1.6.6
+20:49:36.420: [pipewire] Header version: 1.6.6
+20:49:36.420: [pipewire] Created registry 0x56230a9400e0
+20:49:36.420: [camera-portal] Found device v4l2_input.pci-0000_6e_00.4-usb-0_1_1.0
+20:49:36.420: [camera-portal] streaming camera 'v4l2_input.pci-0000_6e_00.4-usb-0_1_1.0'
+20:49:36.420: [pipewire] Created stream 0x7fa3b0002ee0
+20:49:36.420: [pipewire] Stream 0x7fa3b0002ee0 state: "connecting" (error: none)
+20:49:36.420: [pipewire] Playing stream 0x7fa3b0002ee0
+20:49:36.420: [pipewire] Asking for monitor and window
+20:49:36.420: [pipewire] Asking for monitor and window
+20:49:36.427: [pipewire] Stream 0x7fa3b0002ee0 state: "paused" (error: none)
+20:49:36.513: [pipewire] source selected, setting up screencast
+20:49:36.649: [pipewire] Negotiated format:
+20:49:36.649: [pipewire]     Format: 4 (Spa:Enum:VideoFormat:YUY2)
+20:49:36.649: [pipewire]     Size: 1920x1080
+20:49:36.649: [pipewire]     Framerate: 60/1
+20:49:36.651: [pipewire] Stream 0x7fa3b0002ee0 state: "streaming" (error: none)
+20:49:36.774: [pipewire] Server version: 1.6.6
+20:49:36.774: [pipewire] Library version: 1.6.6
+20:49:36.774: [pipewire] Header version: 1.6.6
+20:49:36.774: [pipewire] Created stream 0x56230aad7070
+20:49:36.774: [pipewire] Stream 0x56230aad7070 state: "connecting" (error: none)
+20:49:36.774: [pipewire] Playing stream 0x56230aad7070
+20:49:36.775: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+20:49:36.787: [pipewire] Negotiated format:
+20:49:36.787: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+20:49:36.787: [pipewire]     Modifier: 0x0
+20:49:36.787: [pipewire]     Size: 2560x1440
+20:49:36.787: [pipewire]     Framerate: 0/1
+20:49:36.787: [pipewire] Negotiated format:
+20:49:36.787: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+20:49:36.787: [pipewire]     Modifier: 0x200000000082305
+20:49:36.787: [pipewire]     Size: 2560x1440
+20:49:36.787: [pipewire]     Framerate: 0/1
+20:49:36.788: [pipewire] Stream 0x56230aad7070 state: "streaming" (error: none)
+20:49:36.886: adding 21 milliseconds of audio buffering, total audio buffering is now 21 milliseconds (source: Desktop Audio)
+20:49:36.886: 
+20:49:36.950: adding 21 milliseconds of audio buffering, total audio buffering is now 42 milliseconds (source: Mic/Aux)
+20:49:36.950: 
+20:49:39.126: adding 21 milliseconds of audio buffering, total audio buffering is now 64 milliseconds (source: Mic/Aux)
+20:49:39.126: 
+20:49:52.967: [pipewire] source selected, setting up screencast
+20:49:53.008: [pipewire] Server version: 1.6.6
+20:49:53.008: [pipewire] Library version: 1.6.6
+20:49:53.008: [pipewire] Header version: 1.6.6
+20:49:53.008: [pipewire] Created stream 0x56230ab197f0
+20:49:53.008: [pipewire] Stream 0x56230ab197f0 state: "connecting" (error: none)
+20:49:53.008: [pipewire] Playing stream 0x56230ab197f0
+20:49:53.008: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+20:49:53.012: [pipewire] Negotiated format:
+20:49:53.012: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+20:49:53.012: [pipewire]     Modifier: 0x0
+20:49:53.012: [pipewire]     Size: 2560x1440
+20:49:53.012: [pipewire]     Framerate: 0/1
+20:49:53.012: [pipewire] Negotiated format:
+20:49:53.012: [pipewire]     Format: 12 (Spa:Enum:VideoFormat:BGRA)
+20:49:53.012: [pipewire]     Modifier: 0x200000000082305
+20:49:53.012: [pipewire]     Size: 2560x1440
+20:49:53.012: [pipewire]     Framerate: 0/1
+20:49:53.014: [pipewire] Stream 0x56230ab197f0 state: "streaming" (error: none)
+20:49:57.051: Go live URL: https://ingest.twitch.tv/api/v3/GetClientConfiguration
+20:49:57.051: Preparing enhanced broadcasting stream for:
+20:49:57.051:     custom config:  No
+20:49:57.051:     config url:     https://ingest.twitch.tv/api/v3/GetClientConfiguration
+20:49:57.051:   settings:
+20:49:57.051:     service:               Twitch
+20:49:57.051:     max aggregate bitrate: Auto (0)
+20:49:57.051:     max video tracks:      Auto (0)
+20:49:57.051:     custom rtmp url:       No ('')
+20:49:57.051:     vod track:             No
+20:49:57.051:     canvases:              Main
+20:49:57.058: Go live POST data: {"authentication":"CENSORED","capabilities":{"cpu":{"logical_cores":16,"name":"AMD Ryzen 7 9800X3D 8-Core Processor","physical_cores":8,"speed":5271},"gaming_features":null,"gpu":[{"dedicated_video_memory":17179869184,"device_id":30032,"driver_version":"4.6 (Core Profile) Mesa 26.1.2-arch1.1","model":"Radeon RX 9070/9070 XT/9070 GRE","shared_system_memory":16635498496,"vendor_id":4098}],"memory":{"free":11394420736,"total":33270996992},"system":{"arm":false,"armEmulation":false,"bits":64,"build":0,"name":"Arch Linux","release":"","revision":"","version":"Linux 7.0.11-zen1-1-zen #1 ZEN SMP PREEMPT_DYNAMIC Tue, 02 Jun 2026 18:26:42 +0000"}},"client":{"name":"obs-studio","supported_codecs":["h264","h265","av1"],"version":"32.1.2"},"preferences":{"audio_channels":2,"audio_fixed_buffering":false,"audio_max_buffering_ms":960,"audio_samples_per_sec":48000,"canvases":[{"canvas_height":1440,"canvas_width":2560,"framerate":{"denominator":1,"numerator":60},"height":1440,"width":2560}],"composition_gpu_index":0,"maximum_aggregate_bitrate":null,"maximum_video_tracks":null,"vod_track_audio":false},"schema_version":"2025-01-25","service":"IVS"}
+20:49:57.370: Go live response data: {
+20:49:57.370:     "audio_configurations": {
+20:49:57.370:         "live": [
+20:49:57.370:             {
+20:49:57.370:                 "channels": 2,
+20:49:57.370:                 "codec": "aac",
+20:49:57.370:                 "settings": {
+20:49:57.370:                     "bitrate": 160
+20:49:57.370:                 },
+20:49:57.370:                 "track_id": 0
+20:49:57.370:             }
+20:49:57.370:         ],
+20:49:57.370:         "vod": []
+20:49:57.370:     },
+20:49:57.370:     "encoder_configurations": [
+20:49:57.370:         {
+20:49:57.370:             "bitrate_interpolation_points": [
+20:49:57.370:                 0,
+20:49:57.370:                 5940,
+20:49:57.370:                 7200,
+20:49:57.370:                 9000
+20:49:57.370:             ],
+20:49:57.370:             "canvas_index": 0,
+20:49:57.370:             "framerate": {
+20:49:57.370:                 "denominator": 1,
+20:49:57.370:                 "numerator": 60
+20:49:57.370:             },
+20:49:57.370:             "gpu_scale_type": "OBS_SCALE_BICUBIC",
+20:49:57.370:             "height": 1440,
+20:49:57.370:             "settings": {
+20:49:57.370:                 "bf": 0,
+20:49:57.370:                 "bitrate": 9000,
+20:49:57.370:                 "ffmpeg_opts": "",
+20:49:57.370:                 "keyint_sec": 2,
+20:49:57.370:                 "preset": "quality",
+20:49:57.370:                 "profile": "main",
+20:49:57.370:                 "rate_control": "CBR",
+20:49:57.370:                 "repeat_headers": false
+20:49:57.370:             },
+20:49:57.370:             "type": "hevc_ffmpeg_vaapi_tex",
+20:49:57.370:             "width": 2560
+20:49:57.370:         },
+20:49:57.370:         {
+20:49:57.370:             "bitrate_interpolation_points": [
+20:49:57.370:                 0,
+20:49:57.370:                 4950,
+20:49:57.370:                 6000,
+20:49:57.370:                 7500
+20:49:57.370:             ],
+20:49:57.370:             "canvas_index": 0,
+20:49:57.370:             "framerate": {
+20:49:57.370:                 "denominator": 1,
+20:49:57.370:                 "numerator": 60
+20:49:57.370:             },
+20:49:57.370:             "gpu_scale_type": "OBS_SCALE_BICUBIC",
+20:49:57.370:             "height": 1080,
+20:49:57.370:             "settings": {
+20:49:57.370:                 "bf": 2,
+20:49:57.370:                 "bitrate": 7500,
+20:49:57.370:                 "ffmpeg_opts": "",
+20:49:57.370:                 "keyint_sec": 2,
+20:49:57.370:                 "preset": "balanced",
+20:49:57.370:                 "profile": "high",
+20:49:57.370:                 "rate_control": "CBR",
+20:49:57.370:                 "repeat_headers": false
+20:49:57.370:             },
+20:49:57.370:             "type": "ffmpeg_vaapi_tex",
+20:49:57.370:             "width": 1920
+20:49:57.370:         },
+20:49:57.370:         {
+20:49:57.370:             "bitrate_interpolation_points": [
+20:49:57.370:                 0,
+20:49:57.370:                 2800,
+20:49:57.370:                 3500,
+20:49:57.370:                 3500
+20:49:57.370:             ],
+20:49:57.370:             "canvas_index": 0,
+20:49:57.370:             "framerate": {
+20:49:57.370:                 "denominator": 1,
+20:49:57.370:                 "numerator": 60
+20:49:57.370:             },
+20:49:57.370:             "gpu_scale_type": "OBS_SCALE_BICUBIC",
+20:49:57.370:             "height": 720,
+20:49:57.370:             "settings": {
+20:49:57.370:                 "bf": 2,
+20:49:57.370:                 "bitrate": 3500,
+20:49:57.370:                 "ffmpeg_opts": "",
+20:49:57.370:                 "keyint_sec": 2,
+20:49:57.370:                 "preset": "balanced",
+20:49:57.370:                 "profile": "high",
+20:49:57.370:                 "rate_control": "CBR",
+20:49:57.370:                 "repeat_headers": false
+20:49:57.370:             },
+20:49:57.370:             "type": "ffmpeg_vaapi_tex",
+20:49:57.370:             "width": 1280
+20:49:57.370:         },
+20:49:57.370:         {
+20:49:57.370:             "bitrate_interpolation_points": [
+20:49:57.370:                 0,
+20:49:57.370:                 1000,
+20:49:57.370:                 1000,
+20:49:57.370:                 1000
+20:49:57.370:             ],
+20:49:57.370:             "canvas_index": 0,
+20:49:57.370:             "framerate": {
+20:49:57.370:                 "denominator": 1,
+20:49:57.370:                 "numerator": 30
+20:49:57.370:             },
+20:49:57.370:             "gpu_scale_type": "OBS_SCALE_BICUBIC",
+20:49:57.370:             "height": 480,
+20:49:57.370:             "settings": {
+20:49:57.370:                 "bf": 2,
+20:49:57.370:                 "bitrate": 1000,
+20:49:57.370:                 "ffmpeg_opts": "",
+20:49:57.370:                 "keyint_sec": 2,
+20:49:57.370:                 "preset": "speed",
+20:49:57.370:                 "profile": "high",
+20:49:57.370:                 "rate_control": "CBR",
+20:49:57.370:                 "repeat_headers": false
+20:49:57.370:             },
+20:49:57.370:             "type": "ffmpeg_vaapi_tex",
+20:49:57.370:             "width": 852
+20:49:57.370:         },
+20:49:57.370:         {
+20:49:57.370:             "bitrate_interpolation_points": [
+20:49:57.370:                 0,
+20:49:57.370:                 500,
+20:49:57.370:                 500,
+20:49:57.370:                 500
+20:49:57.370:             ],
+20:49:57.370:             "canvas_index": 0,
+20:49:57.370:             "framerate": {
+20:49:57.370:                 "denominator": 1,
+20:49:57.370:                 "numerator": 30
+20:49:57.370:             },
+20:49:57.370:             "gpu_scale_type": "OBS_SCALE_BICUBIC",
+20:49:57.370:             "height": 360,
+20:49:57.370:             "settings": {
+20:49:57.370:                 "bf": 2,
+20:49:57.370:                 "bitrate": 500,
+20:49:57.370:                 "ffmpeg_opts": "",
+20:49:57.370:                 "keyint_sec": 2,
+20:49:57.370:                 "preset": "balanced",
+20:49:57.370:                 "profile": "main",
+20:49:57.370:                 "rate_control": "CBR",
+20:49:57.370:                 "repeat_headers": false
+20:49:57.370:             },
+20:49:57.370:             "type": "ffmpeg_vaapi_tex",
+20:49:57.370:             "width": 640
+20:49:57.370:         }
+20:49:57.370:     ],
+20:49:57.370:     "ingest_endpoints": [
+20:49:57.370:         {
+20:49:57.370:             "authentication": "CENSORED",
+20:49:57.370:             "protocol": "RTMP",
+20:49:57.370:             "url_template": "rtmp://ingest.global-contribute.live-video.net/app/{stream_key}"
+20:49:57.370:         },
+20:49:57.370:         {
+20:49:57.370:             "authentication": "CENSORED",
+20:49:57.370:             "protocol": "RTMPS",
+20:49:57.370:             "url_template": "rtmps://ingest.global-contribute.live-video.net/app/{stream_key}"
+20:49:57.370:         }
+20:49:57.370:     ],
+20:49:57.370:     "meta": {
+20:49:57.370:         "config_id": "551982f7-5533-4ff5-a31c-a8bcc3b889c4",
+20:49:57.370:         "required_encode_resource_estimate_percent": 57,
+20:49:57.370:         "schema_version": "2025-01-25",
+20:49:57.370:         "service": "IVS"
+20:49:57.370:     }
+20:49:57.370: }
+20:49:57.370: Enhanced broadcasting config_id: '551982f7-5533-4ff5-a31c-a8bcc3b889c4'
+20:49:57.374: encoder 'multitrack video video encoder 0': Scaled resolution matches output resolution, scaling disabled
+20:49:57.383: Setting frame rate divisor to 2 for encoder 3
+20:49:57.386: Setting frame rate divisor to 2 for encoder 4
+20:49:57.386: Using stream key supplied by autoconfig
+20:49:57.386: Using URL template: 'rtmp://ingest.global-contribute.live-video.net/app/{stream_key}'
+20:49:57.386: NV12 texture support enabled
+20:49:57.386: P010 texture support not available
+20:49:57.387: ---------------------------------
+20:49:57.388: [FFmpeg VAAPI encoder: 'multitrack video video encoder 0'] settings:
+20:49:57.388: 	device:       /dev/dri/renderD128
+20:49:57.388: 	rate_control: CBR
+20:49:57.388: 	profile:      1
+20:49:57.388: 	level:        -99
+20:49:57.388: 	qp:           0
+20:49:57.388: 	bitrate:      9000
+20:49:57.388: 	maxrate:      9000
+20:49:57.388: 	keyint:       120
+20:49:57.388: 	width:        2560
+20:49:57.388: 	height:       1440
+20:49:57.388: 	b-frames:     0
+20:49:57.388: 	ffmpeg opts:  
+20:49:57.388: 
+20:49:57.392: NV12 texture support enabled
+20:49:57.392: P010 texture support not available
+20:49:57.393: ---------------------------------
+20:49:57.393: [FFmpeg VAAPI encoder: 'multitrack video video encoder 1'] settings:
+20:49:57.393: 	device:       /dev/dri/renderD128
+20:49:57.393: 	rate_control: CBR
+20:49:57.393: 	profile:      100
+20:49:57.393: 	level:        -99
+20:49:57.393: 	qp:           0
+20:49:57.393: 	bitrate:      7500
+20:49:57.393: 	maxrate:      7500
+20:49:57.393: 	keyint:       120
+20:49:57.393: 	width:        1920
+20:49:57.393: 	height:       1080
+20:49:57.393: 	b-frames:     2
+20:49:57.393: 	ffmpeg opts:  
+20:49:57.393: 
+20:49:57.397: NV12 texture support enabled
+20:49:57.397: P010 texture support not available
+20:49:57.397: ---------------------------------
+20:49:57.397: [FFmpeg VAAPI encoder: 'multitrack video video encoder 2'] settings:
+20:49:57.397: 	device:       /dev/dri/renderD128
+20:49:57.397: 	rate_control: CBR
+20:49:57.397: 	profile:      100
+20:49:57.397: 	level:        -99
+20:49:57.397: 	qp:           0
+20:49:57.397: 	bitrate:      3500
+20:49:57.397: 	maxrate:      3500
+20:49:57.397: 	keyint:       120
+20:49:57.397: 	width:        1280
+20:49:57.397: 	height:       720
+20:49:57.397: 	b-frames:     2
+20:49:57.397: 	ffmpeg opts:  
+20:49:57.397: 
+20:49:57.400: NV12 texture support enabled
+20:49:57.400: P010 texture support not available
+20:49:57.401: ---------------------------------
+20:49:57.401: [FFmpeg VAAPI encoder: 'multitrack video video encoder 3'] settings:
+20:49:57.401: 	device:       /dev/dri/renderD128
+20:49:57.401: 	rate_control: CBR
+20:49:57.401: 	profile:      100
+20:49:57.401: 	level:        -99
+20:49:57.401: 	qp:           0
+20:49:57.401: 	bitrate:      1000
+20:49:57.401: 	maxrate:      1000
+20:49:57.401: 	keyint:       60
+20:49:57.401: 	width:        852
+20:49:57.401: 	height:       480
+20:49:57.401: 	b-frames:     2
+20:49:57.401: 	ffmpeg opts:  
+20:49:57.401: 
+20:49:57.404: NV12 texture support enabled
+20:49:57.404: P010 texture support not available
+20:49:57.404: ---------------------------------
+20:49:57.404: [FFmpeg VAAPI encoder: 'multitrack video video encoder 4'] settings:
+20:49:57.404: 	device:       /dev/dri/renderD128
+20:49:57.404: 	rate_control: CBR
+20:49:57.404: 	profile:      77
+20:49:57.404: 	level:        -99
+20:49:57.404: 	qp:           0
+20:49:57.404: 	bitrate:      500
+20:49:57.404: 	maxrate:      500
+20:49:57.404: 	keyint:       60
+20:49:57.404: 	width:        640
+20:49:57.404: 	height:       360
+20:49:57.404: 	b-frames:     2
+20:49:57.404: 	ffmpeg opts:  
+20:49:57.404: 
+20:49:57.411: libfdk_aac encoder created
+20:49:57.411: libfdk_aac bitrate: 160, channels: 2
+20:49:57.411: [rtmp stream: 'rtmp multitrack video'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 0' does not support on-the-fly bitrate reconfiguration.
+20:49:57.411: [rtmp stream: 'rtmp multitrack video'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 1' does not support on-the-fly bitrate reconfiguration.
+20:49:57.411: [rtmp stream: 'rtmp multitrack video'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 2' does not support on-the-fly bitrate reconfiguration.
+20:49:57.411: [rtmp stream: 'rtmp multitrack video'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 3' does not support on-the-fly bitrate reconfiguration.
+20:49:57.411: [rtmp stream: 'rtmp multitrack video'] Dynamic bitrate disabled. The encoder 'multitrack video video encoder 4' does not support on-the-fly bitrate reconfiguration.
+20:49:57.411: [rtmp stream: 'rtmp multitrack video'] Successfully loaded dynamic bitrate interpolation settings
+20:49:57.411: [rtmp stream: 'rtmp multitrack video'] Connecting to RTMP URL rtmp://ingest.global-contribute.live-video.net/app...
+20:49:58.298: [rtmp stream: 'rtmp multitrack video'] Connection to rtmp://ingest.global-contribute.live-video.net/app (35.55.30.13) successful
+20:49:58.313: ==== Streaming Start ===============================================
+21:58:32.238: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+21:58:33.405: [pipewire] Stream 0x56230aad7070 state: "streaming" (error: none)
+21:58:34.138: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+21:59:50.721: [pipewire] Stream 0x56230ab197f0 state: "streaming" (error: none)
+21:59:51.305: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+22:34:20.171: [pipewire] Stream 0x56230aad7070 state: "streaming" (error: none)
+22:34:20.638: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+22:41:36.371: [pipewire] Stream 0x56230ab197f0 state: "streaming" (error: none)
+22:41:36.955: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+22:52:06.288: [pipewire] Stream 0x56230aad7070 state: "streaming" (error: none)
+22:52:10.038: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+22:52:27.627: User added source 'Text (FreeType 2)' (text_ft2_source_v2) to scene 'Scene'
+23:02:11.788: [pipewire] Stream 0x56230ab197f0 state: "streaming" (error: none)
+23:02:12.355: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+23:24:14.688: [pipewire] Stream 0x56230aad7070 state: "streaming" (error: none)
+23:24:17.271: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+23:24:18.388: [pipewire] Stream 0x56230ab197f0 state: "streaming" (error: none)
+23:24:19.388: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+23:29:17.571: [pipewire] Stream 0x56230ab197f0 state: "streaming" (error: none)
+23:29:18.505: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+00:10:36.288: [pipewire] Stream 0x56230aad7070 state: "streaming" (error: none)
+00:10:37.171: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+00:13:35.321: [pipewire] Stream 0x56230ab197f0 state: "streaming" (error: none)
+00:13:36.754: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+00:39:54.504: [pipewire] Stream 0x56230aad7070 state: "streaming" (error: none)
+00:39:55.421: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+00:45:51.988: [pipewire] Stream 0x56230ab197f0 state: "streaming" (error: none)
+00:45:52.738: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+01:07:11.038: [pipewire] Stream 0x56230aad7070 state: "streaming" (error: none)
+01:09:01.721: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+01:11:44.554: [pipewire] Stream 0x56230ab197f0 state: "streaming" (error: none)
+01:11:45.254: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+01:13:32.938: [pipewire] Stream 0x56230aad7070 state: "streaming" (error: none)
+01:13:33.638: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+01:16:32.871: [pipewire] Stream 0x56230ab197f0 state: "streaming" (error: none)
+01:16:33.471: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+01:57:11.854: [pipewire] Stream 0x56230aad7070 state: "streaming" (error: none)
+01:57:12.471: [pipewire] Stream 0x56230ab197f0 state: "paused" (error: none)
+01:59:34.788: [rtmp stream: 'rtmp multitrack video'] User stopped the stream
+01:59:34.788: Output 'rtmp multitrack video': stopping
+01:59:34.788: Output 'rtmp multitrack video': Total frames output: 4458312
+01:59:34.788: Output 'rtmp multitrack video': Total drawn frames: 1114643
+01:59:34.789: ==== Streaming Stop ================================================
+01:59:34.795: libfdk_aac encoder destroyed
+01:59:34.796: ==== Streaming Stop ================================================
+02:06:41.833: ==== Shutting down ==================================================
+02:06:41.836: pulse-input: Stopped recording from 'alsa_output.usb-MOTU_M2_M2MA089BTX-00.HiFi__Line__sink.monitor'
+02:06:41.836: pulse-input: Got 760978 packets with 913173600 frames
+02:06:41.836: Deduplication logic stopped.
+02:06:41.836: pulse-input: Stopped recording from 'alsa_input.usb-MOTU_M2_M2MA089BTX-00.HiFi__Mic1__source'
+02:06:41.836: pulse-input: Got 760977 packets with 913172400 frames
+02:06:41.836: [pipewire] Stream 0x56230aad7070 state: "paused" (error: none)
+02:06:41.836: [pipewire] Stream 0x56230aad7070 state: "unconnected" (error: none)
+02:06:41.837: [pipewire] Stream 0x7fa3b0002ee0 state: "paused" (error: none)
+02:06:41.837: [pipewire] Stream 0x7fa3b0002ee0 state: "unconnected" (error: none)
+02:06:41.838: [pipewire] Stream 0x56230ab197f0 state: "unconnected" (error: none)
+02:06:41.869: All scene data cleared
+02:06:41.869: ------------------------------------------------
+02:06:41.872: Tried to call obs_frontend_remove_event_callback with no callbacks!
+02:06:41.913: [obs-websocket] [obs_module_unload] Shutting down...
+02:06:41.913: Tried to call obs_frontend_remove_event_callback with no callbacks!
+02:06:41.913: [obs-websocket] [obs_module_unload] Finished shutting down.
+02:06:41.931: [Scripting] Total detached callbacks: 0
+02:06:41.932: Freeing OBS context data
+02:06:41.945: == Profiler Results =============================
+02:06:41.945: run_program_init: 338.949 ms
+02:06:41.945:  ┣OBSApp::AppInit: 10.854 ms
+02:06:41.945:  ┃ ┗OBSApp::InitLocale: 1.233 ms
+02:06:41.945:  ┗OBSApp::OBSInit: 266.657 ms
+02:06:41.945:    ┣obs_startup: 1.126 ms
+02:06:41.945:    ┗OBSBasic::OBSInit: 238.818 ms
+02:06:41.945:      ┣OBSBasic::InitBasicConfig: 0.309 ms
+02:06:41.945:      ┣OBSBasic::ResetAudio: 0.093 ms
+02:06:41.945:      ┣OBSBasic::ResetVideo: 27.155 ms
+02:06:41.945:      ┃ ┗obs_init_graphics: 26.107 ms
+02:06:41.945:      ┃   ┗shader compilation: 15.156 ms
+02:06:41.945:      ┣OBSBasic::InitOBSCallbacks: 0.002 ms
+02:06:41.945:      ┣OBSBasic::InitHotkeys: 0.016 ms
+02:06:41.945:      ┣obs_load_all_modules2: 133.87 ms
+02:06:41.945:      ┃ ┣obs_init_module(decklink-captions.so): 0 ms
+02:06:41.945:      ┃ ┣obs_init_module(decklink-output-ui.so): 0 ms
+02:06:41.945:      ┃ ┣obs_init_module(decklink.so): 0.04 ms
+02:06:41.945:      ┃ ┣obs_init_module(frontend-tools.so): 43.554 ms
+02:06:41.945:      ┃ ┣obs_init_module(image-source.so): 0.003 ms
+02:06:41.945:      ┃ ┣obs_init_module(linux-alsa.so): 0.001 ms
+02:06:41.945:      ┃ ┣obs_init_module(linux-capture.so): 0 ms
+02:06:41.945:      ┃ ┣obs_init_module(linux-jack.so): 0.002 ms
+02:06:41.945:      ┃ ┣obs_init_module(linux-pipewire.so): 6.659 ms
+02:06:41.945:      ┃ ┣obs_init_module(linux-pulseaudio.so): 0.001 ms
+02:06:41.945:      ┃ ┣obs_init_module(linux-v4l2.so): 1.497 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-browser.so): 0.026 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-ffmpeg.so): 6.083 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-filters.so): 0.008 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-libfdk.so): 0 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-nvenc.so): 0.039 ms
+02:06:41.945:      ┃ ┃ ┗nvenc_check: 0.032 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-outputs.so): 0.002 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-qsv11.so): 3.761 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-transitions.so): 0.003 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-vst.so): 0.001 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-webrtc.so): 0.004 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-websocket.so): 3.353 ms
+02:06:41.945:      ┃ ┣obs_init_module(obs-x264.so): 0.001 ms
+02:06:41.945:      ┃ ┣obs_init_module(rtmp-services.so): 0.517 ms
+02:06:41.945:      ┃ ┣obs_init_module(text-freetype2.so): 0.006 ms
+02:06:41.945:      ┃ ┗obs_init_module(vlc-video.so): 0.734 ms
+02:06:41.945:      ┣OBSBasic::InitService: 0.938 ms
+02:06:41.945:      ┣OBSBasic::ResetOutputs: 3.546 ms
+02:06:41.945:      ┣OBSBasic::CreateHotkeys: 0.077 ms
+02:06:41.945:      ┣OBSBasic::InitPrimitives: 0.038 ms
+02:06:41.945:      ┗OBSBasic::Load: 34.022 ms
+02:06:41.945: obs_hotkey_thread(25 ms): min=0 ms, median=0 ms, max=0.623 ms, 99th percentile=0.001 ms, 100% below 25 ms
+02:06:41.945: audio_thread(Audio): min=0.004 ms, median=0.19 ms, max=10.76 ms, 99th percentile=0.391 ms
+02:06:41.945:  ┗receive_audio: min=0.002 ms, median=0.167 ms, max=2.902 ms, 99th percentile=0.243 ms
+02:06:41.945:    ┣buffer_audio: min=0 ms, median=0 ms, max=0.153 ms, 99th percentile=0.001 ms
+02:06:41.945:    ┗do_encode: min=0.069 ms, median=0.166 ms, max=2.9 ms, 99th percentile=0.241 ms
+02:06:41.945:      ┣encode(multitrack video live audio 0): min=0.066 ms, median=0.158 ms, max=2.514 ms, 99th percentile=0.227 ms
+02:06:41.945:      ┗send_packet: min=0.001 ms, median=0.006 ms, max=2.697 ms, 99th percentile=0.026 ms
+02:06:41.945: obs_graphics_thread(16.6667 ms): min=0.045 ms, median=0.417 ms, max=95.796 ms, 99th percentile=0.76 ms, 99.9989% below 16.667 ms
+02:06:41.945:  ┣tick_sources: min=0 ms, median=0.005 ms, max=16.34 ms, 99th percentile=0.012 ms
+02:06:41.945:  ┣output_frame: min=0.032 ms, median=0.316 ms, max=15.382 ms, 99th percentile=0.593 ms
+02:06:41.945:  ┃ ┗gs_context(video->graphics): min=0.014 ms, median=0.039 ms, max=6.635 ms, 99th percentile=0.181 ms, 5.8822 calls per parent call
+02:06:41.945:  ┃   ┣render_video: min=0.003 ms, median=0.018 ms, max=4.732 ms, 99th percentile=0.146 ms
+02:06:41.945:  ┃   ┃ ┣render_main_texture: min=0.002 ms, median=0.004 ms, max=4.727 ms, 99th percentile=0.143 ms
+02:06:41.945:  ┃   ┃ ┣render_convert_texture: min=0.004 ms, median=0.007 ms, max=2.979 ms, 99th percentile=0.021 ms, 0.829955 calls per parent call
+02:06:41.945:  ┃   ┃ ┣output_gpu_encoders: min=0 ms, median=0.001 ms, max=2.269 ms, 99th percentile=0.002 ms, 0.829955 calls per parent call
+02:06:41.945:  ┃   ┃ ┗render_output_texture: min=0.002 ms, median=0.004 ms, max=1.945 ms, 99th percentile=0.01 ms, 0.663964 calls per parent call
+02:06:41.945:  ┃   ┗gs_flush: min=0.001 ms, median=0.017 ms, max=4.451 ms, 99th percentile=0.045 ms
+02:06:41.945:  ┗render_displays: min=0.001 ms, median=0.073 ms, max=95.697 ms, 99th percentile=0.202 ms
+02:06:41.945: obs_gpu_encode_thread(16.6667 ms): min=0.08 ms, median=0.478 ms, max=33.023 ms, 99th percentile=0.928 ms, 99.9996% below 16.667 ms
+02:06:41.945:  ┣gpu_encode_frame: min=0.076 ms, median=0.469 ms, max=33.013 ms, 99th percentile=0.918 ms
+02:06:41.945:  ┗send_packet: min=0.001 ms, median=0.005 ms, max=2.191 ms, 99th percentile=0.032 ms
+02:06:41.945: obs_gpu_encode_thread(16.6667 ms): min=0.081 ms, median=0.353 ms, max=32.441 ms, 99th percentile=0.612 ms, 99.9996% below 16.667 ms
+02:06:41.945:  ┣gpu_encode_frame: min=0.075 ms, median=0.345 ms, max=32.434 ms, 99th percentile=0.602 ms
+02:06:41.945:  ┗send_packet: min=0.001 ms, median=0.005 ms, max=3.131 ms, 99th percentile=0.016 ms
+02:06:41.945: obs_gpu_encode_thread(16.6667 ms): min=0.068 ms, median=0.459 ms, max=32.644 ms, 99th percentile=0.745 ms, 99.9996% below 16.667 ms
+02:06:41.945:  ┣gpu_encode_frame: min=0.065 ms, median=0.453 ms, max=32.633 ms, 99th percentile=0.735 ms
+02:06:41.945:  ┗send_packet: min=0 ms, median=0.004 ms, max=3.032 ms, 99th percentile=0.027 ms
+02:06:41.945: obs_gpu_encode_thread(16.6667 ms): min=0 ms, median=0.124 ms, max=32.436 ms, 99th percentile=0.497 ms, 99.9998% below 16.667 ms
+02:06:41.945:  ┣gpu_encode_frame: min=0.081 ms, median=0.323 ms, max=32.43 ms, 99th percentile=0.534 ms, 0.5 calls per parent call
+02:06:41.945:  ┗send_packet: min=0.001 ms, median=0.007 ms, max=2.783 ms, 99th percentile=0.028 ms, 0.499997 calls per parent call
+02:06:41.945: obs_gpu_encode_thread(16.6667 ms): min=0 ms, median=0.123 ms, max=32.571 ms, 99th percentile=0.577 ms, 99.9998% below 16.667 ms
+02:06:41.945:  ┣gpu_encode_frame: min=0.092 ms, median=0.4 ms, max=32.566 ms, 99th percentile=0.619 ms, 0.5 calls per parent call
+02:06:41.945:  ┗send_packet: min=0.001 ms, median=0.005 ms, max=2.11 ms, 99th percentile=0.032 ms, 0.499997 calls per parent call
+02:06:41.945: =================================================
+02:06:41.945: == Profiler Time Between Calls ==================
+02:06:41.945: obs_hotkey_thread(25 ms): min=25.003 ms, median=25.055 ms, max=29.612 ms, 99.9473% within ±2% of 25 ms (0% lower, 0.0526748% higher)
+02:06:41.945: obs_graphics_thread(16.6667 ms): min=0.845 ms, median=16.667 ms, max=95.8 ms, 99.8742% within ±2% of 16.667 ms (0.0624596% lower, 0.0633357% higher)
+02:06:41.945: obs_gpu_encode_thread(16.6667 ms): min=1.984 ms, median=16.667 ms, max=33.037 ms, 99.6184% within ±2% of 16.667 ms (0.187065% lower, 0.194512% higher)
+02:06:41.945: obs_gpu_encode_thread(16.6667 ms): min=1.285 ms, median=16.667 ms, max=33.134 ms, 99.5451% within ±2% of 16.667 ms (0.227439% lower, 0.227439% higher)
+02:06:41.945: obs_gpu_encode_thread(16.6667 ms): min=1.967 ms, median=16.666 ms, max=33.989 ms, 99.4536% within ±2% of 16.667 ms (0.273106% lower, 0.273285% higher)
+02:06:41.945: obs_gpu_encode_thread(16.6667 ms): min=0.529 ms, median=16.666 ms, max=33.5 ms, 99.3351% within ±2% of 16.667 ms (0.330795% lower, 0.334115% higher)
+02:06:41.945: obs_gpu_encode_thread(16.6667 ms): min=0.48 ms, median=16.666 ms, max=33.99 ms, 99.1989% within ±2% of 16.667 ms (0.401763% lower, 0.399341% higher)
+02:06:41.945: =================================================
+02:06:41.973: Number of memory leaks: 0

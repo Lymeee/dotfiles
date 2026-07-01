@@ -1,0 +1,24 @@
+2026/06/24-19:34:26.821 bfce Reusing MANIFEST /home/lymee/.config/obs-studio/plugin_config/obs-browser/Session Storage/MANIFEST-000001
+2026/06/24-19:34:26.821 bfce Recovering log #106
+2026/06/24-19:34:26.822 bfce Reusing old log /home/lymee/.config/obs-studio/plugin_config/obs-browser/Session Storage/000106.log 
+2026/06/24-20:10:31.997 bfcf Level-0 table #110: started
+2026/06/24-20:10:32.008 bfcf Level-0 table #110: 20369 bytes OK
+2026/06/24-20:10:32.009 bfcf Delete type=0 #106
+2026/06/24-21:32:38.167 bfcf Level-0 table #112: started
+2026/06/24-21:32:38.191 bfcf Level-0 table #112: 18323 bytes OK
+2026/06/24-21:32:38.192 bfcf Delete type=0 #109
+2026/06/24-22:54:38.511 bfcf Level-0 table #114: started
+2026/06/24-22:54:38.512 bfcf Level-0 table #114: 18336 bytes OK
+2026/06/24-22:54:38.512 bfcf Delete type=0 #111
+2026/06/24-22:54:38.513 bfcf Compacting 4@0 + 1@1 files
+2026/06/24-22:54:38.514 bfcf Generated table #115@0: 102 keys, 7009 bytes
+2026/06/24-22:54:38.514 bfcf Compacted 4@0 + 1@1 files => 7009 bytes
+2026/06/24-22:54:38.516 bfcf compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/06/24-22:54:38.516 bfcf Delete type=2 #105
+2026/06/24-22:54:38.516 bfcf Delete type=2 #107
+2026/06/24-22:54:38.516 bfcf Delete type=2 #110
+2026/06/24-22:54:38.516 bfcf Delete type=2 #112
+2026/06/24-22:54:38.516 bfcf Delete type=2 #114
+2026/06/25-00:11:17.501 bfcf Level-0 table #117: started
+2026/06/25-00:11:17.503 bfcf Level-0 table #117: 18332 bytes OK
+2026/06/25-00:11:17.504 bfcf Delete type=0 #113
